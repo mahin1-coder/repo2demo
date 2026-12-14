@@ -3,7 +3,7 @@
 <p align="center"><strong>Turn source code into a demo grounded in what actually ran.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Mahin-11/repo2demo/actions/workflows/ci.yml"><img alt="Tests" src="https://github.com/Mahin-11/repo2demo/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/mahin1-coder/repo2demo/actions/workflows/ci.yml"><img alt="Tests" src="https://github.com/mahin1-coder/repo2demo/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-36CDBB?style=flat-square"></a>
   <img alt="Python 3.11 and newer" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
 </p>
@@ -19,7 +19,9 @@
 
 <p align="center"><img src="assets/repo2demo-banner.svg" alt="A public repository passes through an isolated run to produce a recorded demo and evidence." width="1280"></p>
 
-> **Product validation is in progress.** The current acceptance results and supported workloads are documented below; the previous baseline is retained for comparison.
+<!-- repo2demo:validation:start -->
+> **Validation recorded:** 11/20 (55%) reviewed regression successes and 4/5 (80%) fresh held-out successes. Both cohorts are complete with no videos awaiting review. See [evaluation](#evaluation) for failures and scope.
+<!-- repo2demo:validation:end -->
 
 Provide a public GitHub URL. repo2demo inspects the source, plans a demonstration, runs it in Docker, checks the recorded behavior, and composes captioned video with inspectable evidence.
 
@@ -27,7 +29,7 @@ Provide a public GitHub URL. repo2demo inspects the source, plans a demonstratio
 
 ![A real Click styling call recorded inside the offline sandbox](assets/click-demo.gif)
 
-A real styling API call from pinned Click source, installed and recorded offline.
+A prior real styling API recording from pinned Click source, installed and recorded offline. Current acceptance results are below.
 
 ## Quick start
 
@@ -36,7 +38,7 @@ Local setup requires **Apple Silicon macOS**, **Python 3.11+**, a running **Dock
 **1. Install**
 
 ```sh
-git clone https://github.com/Mahin-11/repo2demo.git
+git clone https://github.com/mahin1-coder/repo2demo.git
 cd repo2demo
 python3.11 -m venv .venv
 . .venv/bin/activate
@@ -117,13 +119,23 @@ A library snippet establishes its recorded behavior. Containers and model checks
 
 ## Evaluation
 
-The current product regression and fresh held-out runs are being completed. Final rates will be regenerated from retained results and reviewed recordings before publication.
+| Cohort | Completed / selected | Videos produced | Reviewed successes | Awaiting review |
+|---|---:|---:|---:|---:|
+| Regression (previously observed) | 20 / 20 | 11 | 11/20 (55%) | 0 |
+| Fresh held-out | 5 / 5 | 4 | 4/5 (80%) | 0 |
 
-The original twenty observed repositories are regressions. Five selected repositories form the fresh held-out cohort; code, prompts, model, runtime, and selection are frozen before execution.
+Both selected cohorts are complete. Regression rows retain the latest outcomes across tuning revisions; they are not a frozen single-revision estimate. The five fresh held-out cases used the implementation, model and runtime frozen before execution.
 
-Success requires the functional check **and** a frame-review verdict bound to the source URL, SHA, and MP4 hash. Unreviewed videos never count. Agent reviews are labeled, not independent human annotations.
+| Cohort | Retained failure categories |
+|---|---|
+| Regression (previously observed) | caption grounding rejected: 1; timeout: 3; unclear: 5 |
+| Fresh held-out | unclear: 1 |
 
-Methodology and outcomes: [EVAL.md](EVAL.md). The [original v0.1 baseline](eval/baseline-v0.1/EVAL.md) remains preserved; its old held-out cases are now observed regressions. Small cohorts do not establish universal reliability.
+Success requires both the in-pipeline functional check and an actual frame-review verdict bound to source URL, SHA and MP4 hash. Produced videos with rejected reviews remain failures. Reviews recorded here are agent reviews, not independent human annotations.
+
+A successful snippet demonstrates its recorded operation; this small sample does not establish reliability for every repository. Projects needing missing input assets, credentials, GPU resources, unsupported runtimes, or unavailable dependencies may fail.
+
+Full attempts, timing, functionality verdicts, caption grounding and reviewer attribution: [EVAL.md](EVAL.md) and [product results](eval/product-results.json). The [original v0.1 baseline](eval/baseline-v0.1/EVAL.md), including its 1/5 historical held-out outcome, remains preserved. Those old cases are now observed regressions.
 
 ## Configuration
 
@@ -152,6 +164,7 @@ Matching stages are cached; `--force` reruns them. Prior attempts remain retaine
 
 ## Roadmap
 
+- Improve local planning reliability and caption variety.
 - Add Rust and Node runtimes with pinned source installation.
 - Expand fresh tests and independent human video reviews.
 - Improve capture for dynamic browser interfaces.

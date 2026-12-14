@@ -174,3 +174,7 @@ The first Humanize response tried too many examples and truncated JSON. The fina
 ## Freeze external tokenizer metadata
 
 The selected model stores its chat template in a separate .jinja file. Fresh-test identity now hashes every root JSON/Jinja model metadata file, matching the local cache identity inventory and including template/vocabulary bytes. Weights retain the existing pinned-revision, size and timestamp records rather than being rehashed. A negative contract changes only template bytes while preserving its length/timestamp and unchanged weights/configuration; the old implementation wrongly resumed, while the new guard rejects it. The full portable suite passes 264 tests. This affects provenance checking only; runtime plans and executions are unchanged. No fresh source has been read.
+
+## Requested GitHub publishing account
+
+The initial public repository used the previously active Mahin-11 login. The user clarified that publication belongs under the authenticated mahin1-coder account. Switch the active GitHub login, publish the same committed history under mahin1-coder/repo2demo and update current README/post links. This is publication metadata and documentation only; frozen implementation/model/runtime files are unchanged. Prior CI and historical records retain their original provenance. The external Untitled drive disconnected after evaluation and before current local dogfooding, so model/media work waits for that drive rather than using internal storage.
