@@ -8,40 +8,40 @@ Regression rows retain the latest reviewed outcomes across recorded tuning revis
 
 | Cohort | Completed / selected | Videos produced | Reviewed successes | Rate (completed) | Awaiting review | Final |
 |---|---:|---:|---:|---:|---:|---|
-| Regression (previously observed) | 20 / 20 | 6 | 6 | 30.0% | 0 | True |
+| Regression (previously observed) | 20 / 20 | 11 | 11 | 55.0% | 0 | True |
 | Fresh held-out | 0 / 5 | 0 | 0 | not measured | 0 | False |
 
 ### Failure breakdown
 
 | Cohort | Failures |
 |---|---|
-| Regression (previously observed) | unclear: 9; no functional demonstration: 1; timeout: 4 |
+| Regression (previously observed) | unclear: 5; timeout: 3; caption grounding rejected: 1 |
 | Fresh held-out | not measured |
 
 ### Per-repository outcomes
 
 | Repository | Cohort | Video | Pipeline functional gate | Reviewed success | Attempts | Seconds | Failure | Caption pass rate |
 |---|---|---|---|---|---:|---:|---|---:|
-| psf/black | Regression (previously observed) | False | not reached / missing | False | 3 | 369.6 | unclear | not measured |
+| psf/black | Regression (previously observed) | False | not reached / missing | False | 3 | 464.6 | unclear | not measured |
 | Textualize/rich | Regression (previously observed) | True | pass | True | 1 | 231.1 | — | 100.0% |
-| pallets/click | Regression (previously observed) | False | not reached / missing | False | 3 | 253.5 | unclear | not measured |
+| pallets/click | Regression (previously observed) | False | not reached / missing | False | 3 | 476.6 | unclear | not measured |
 | fastapi/typer | Regression (previously observed) | True | pass | True | 1 | 203.8 | — | 100.0% |
-| httpie/cli | Regression (previously observed) | False | not reached / missing | False | 3 | 351.4 | unclear | not measured |
+| httpie/cli | Regression (previously observed) | True | pass | True | 2 | 581.1 | — | 83.3% |
 | astral-sh/ruff | Regression (previously observed) | False | not reached / missing | False | 3 | 129.2 | unclear | not measured |
-| psf/requests | Regression (previously observed) | False | not reached / missing | False | 3 | 212.4 | unclear | not measured |
+| psf/requests | Regression (previously observed) | True | pass | True | 1 | 288.0 | — | 83.3% |
 | more-itertools/more-itertools | Regression (previously observed) | True | pass | True | 1 | 196.5 | — | 100.0% |
 | pydantic/pydantic | Regression (previously observed) | True | pass | True | 1 | 252.4 | — | 100.0% |
-| jmespath/jmespath.py | Regression (previously observed) | False | not reached / missing | False | 3 | 217.3 | unclear | not measured |
-| pallets/flask | Regression (previously observed) | False | rejected | False | 3 | 319.3 | no functional demonstration | not measured |
-| bottlepy/bottle | Regression (previously observed) | False | not reached / missing | False | 2 | 600.2 | timeout | not measured |
+| jmespath/jmespath.py | Regression (previously observed) | True | pass | True | 1 | 216.0 | — | 100.0% |
+| pallets/flask | Regression (previously observed) | True | pass | True | 1 | 217.8 | — | 100.0% |
+| bottlepy/bottle | Regression (previously observed) | False | not reached / missing | False | 3 | 486.6 | unclear | not measured |
 | streamlit/streamlit | Regression (previously observed) | False | not reached / missing | False | 0 | 132.5 | timeout | not measured |
 | Textualize/textual | Regression (previously observed) | False | not reached / missing | False | 1 | 600.1 | timeout | not measured |
 | chmln/sd | Regression (previously observed) | False | not reached / missing | False | 3 | 261.0 | unclear | not measured |
 | python-humanize/humanize | Regression (previously observed) | True | pass | True | 1 | 131.5 | — | 100.0% |
 | un33k/python-slugify | Regression (previously observed) | True | pass | True | 1 | 123.1 | — | 100.0% |
-| lepture/mistune | Regression (previously observed) | False | not reached / missing | False | 3 | 600.1 | timeout | not measured |
-| fastapi/fastapi | Regression (previously observed) | False | rejected | False | 3 | 567.2 | unclear | not measured |
-| gradio-app/gradio | Regression (previously observed) | False | not reached / missing | False | 3 | 582.7 | unclear | not measured |
+| lepture/mistune | Regression (previously observed) | True | pass | True | 1 | 270.6 | — | 100.0% |
+| fastapi/fastapi | Regression (previously observed) | False | pass | False | 1 | 379.9 | caption grounding rejected | not measured |
+| gradio-app/gradio | Regression (previously observed) | False | not reached / missing | False | 2 | 600.7 | timeout | not measured |
 
 ## Protocol and provenance
 

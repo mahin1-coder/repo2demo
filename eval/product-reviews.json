@@ -180,5 +180,125 @@
       "Accented input and normalized computed slug are visible together.",
       "All three captions repeat the same result line."
     ]
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/httpie/cli",
+    "sha": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+    "video_sha256": "baa6b708965e3237c2376179ff93f9cfea5d60d2aac73b39838be95ebc135768",
+    "frames": [
+      3.323861374999251,
+      9.143651750999197
+    ],
+    "sheet": "/private/tmp/repo2demo-review-httpie__cli-baa6b708965e.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001",
+      "L0002",
+      "L0010"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show the HTTPie command GET http://127.0.0.1:8765/example and its computed response presentation: HTTP/1.0 200 OK, headers, and JSON containing fixture=true, message=hello, path=/example. Editable installation and SOURCE_ORIGIN=file:///output/repo establish the pinned target source; execution exits 0. The input is an explicitly labeled local HTTP fixture inside the offline sandbox. This verifies HTTPie performing one local GET and rendering its real response, not access to any external service. Captions exactly cite L0001/L0002/L0010.",
+    "quality_observations": [
+      "Fixture identity, command, status, headers and JSON body remain readable.",
+      "Title uses the repository basename cli rather than HTTPie."
+    ],
+    "input_fixture": "Explicit loopback HTTP server inside the sandbox"
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/psf/requests",
+    "sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+    "video_sha256": "eb18b27806cb2b60c65def722eff313ed977ab4280c693fb8a87f1e8ae9f383a",
+    "frames": [
+      3.5207818330010925,
+      8.218602750999707
+    ],
+    "sheet": "/private/tmp/repo2demo-review-psf__requests-eb18b27806cb.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001"
+    ],
+    "functional_success": true,
+    "reason": "Decoded frames visibly show requests.get('http://127.0.0.1:8765/example') and the actual response status 200. The input is explicitly labeled as a local HTTP fixture inside the sandbox. Execution exits 0 and editable-source provenance records file:///output/repo and /output/repo/src. This verifies one real local HTTP GET and status-code access from the pinned Requests source, not external-network availability. Captions exactly quote the recorded fixture notice in L0001; the functional result itself is L0002.",
+    "quality_observations": [
+      "Source, fixture identity, and returned status remain readable together.",
+      "All three captions repeat the fixture notice instead of highlighting the returned HTTP status."
+    ],
+    "input_fixture": "Explicit loopback HTTP server inside the sandbox"
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/jmespath/jmespath.py",
+    "sha": "2812594e69d43098ef60f81f4efc404c071b0418",
+    "video_sha256": "29cd612b3ddd4668e72dfb965faa58744d37d8aa2113991b79c274879d190ee6",
+    "frames": [
+      3.481239707999703,
+      6.289456500000597
+    ],
+    "sheet": "/private/tmp/repo2demo-review-jmespath__jmespath.py-29cd612b3ddd.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show jmespath.search evaluating foo.bar against the nested input {'foo': {'bar': 'baz'}} and printing the computed value baz. Source and result are readable together. Execution exits 0, installation is editable from the cloned repository, and SOURCE_ORIGIN=file:///output/repo is recorded. Captions exactly cite L0001. This verifies one nested-path lookup only.",
+    "quality_observations": [
+      "Concrete nested input, query, and computed result remain visible together.",
+      "All three captions repeat the same short result."
+    ]
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/lepture/mistune",
+    "sha": "f7ec702edfc1ad5579a76f881238841af266d93c",
+    "video_sha256": "3bb062530d0a882c55c83883541ae6b5033d05045da27a04a43b00eefcd0124b",
+    "frames": [
+      4.3011155839987625,
+      7.106900458999007
+    ],
+    "sheet": "/private/tmp/repo2demo-review-lepture__mistune-3bb062530d0a.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001",
+      "L0002"
+    ],
+    "functional_success": true,
+    "reason": "Decoded frames visibly show Mistune parsing Hello **world**! into <p>Hello <strong>world</strong>!</p>, followed by the computed paragraph-prefix check Success: True. Source and outputs are readable together; execution exits 0. Install logs build editable mistune-3.4.0 from /output/repo; the later pip install -U mistune reports the existing 3.4.0 requirement already satisfied, with no replacement, and source provenance remains local. Captions exactly cite L0001/L0002. This verifies this Markdown-to-HTML operation only.",
+    "quality_observations": [
+      "Clear source, generated HTML and actual boolean check are visible together.",
+      "The generated HTML result is repeated in two captions."
+    ]
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/pallets/flask",
+    "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+    "video_sha256": "9175b0454150feddc84fcd9dbd6dc2f0f9413f7fafd04ea0b6d729d7d9174f59",
+    "frames": [
+      4.753851625998505,
+      7.570426416998089
+    ],
+    "sheet": "/private/tmp/repo2demo-review-pallets__flask-9175b0454150.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show a Flask route registered at /, a Werkzeug WSGI client making GET / through that Flask app, and the computed status/body 200 Hello, World!. Source and response are readable together. Execution exits 0; Flask is installed editable from the pinned clone and SOURCE_ORIGIN=file:///output/repo is recorded. Captions exactly cite L0001. This verifies one in-process WSGI routing/response cycle, not a deployed web service or browser workflow.",
+    "quality_observations": [
+      "A real request and response are visible, beyond construction or route registration alone.",
+      "All three captions repeat the same response line."
+    ]
   }
 ]
