@@ -1,0 +1,109 @@
+{
+  "commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d",
+  "status": "",
+  "protocol": "functional-execution-v2",
+  "code": {
+    "sha256": "d06d3b16b752b3d3cd75a718b1736ebe12eee5527b30257bfe457c150235c92d",
+    "files": {
+      "env/macos-runtime.lock": "3c47d81cf9aa728680ca2a7381caae07e6b43d551c1777395326a3ef7cc36b36",
+      "env/runtime-constraints.txt": "f56f78e263a1b9a94fbe3332196a672d54f1b4133ff1bfa86758b463bb306ee9",
+      "pyproject.toml": "f336643013836bf6a17cbec4e73f0c87e4384ce212aca7b1eed6b9e459f21f50",
+      "src/repo2demo/__init__.py": "5cc6daa9dca0f5406f2510763393b853012f4f924100c4b79cd4d7a749c4470e",
+      "src/repo2demo/api_outline.py": "e568c151a1cf0c3516600385843fcaed273732e87c966e2c47607e196d034477",
+      "src/repo2demo/cli.py": "668168688f74e8522ea954ca5d3c7e0b9c63b37c175512d2e735e8ea52ed5b24",
+      "src/repo2demo/commands.py": "65bfd5dd4ddd2b8b88262c46e2566d5b100997e9806c5534ae1d9c849c4efa92",
+      "src/repo2demo/compose.py": "ff0568515a54d5a326dd310bd64be6fa9b5ec3e413347d303910ed4a9fdc48da",
+      "src/repo2demo/diagnostics.py": "68d73d34e7ef23dfd9d697bfbfaa7b547f49d3db03ed365744cb8431ddf7b203",
+      "src/repo2demo/doctor.py": "1cd15d64f6cce263002b88d9b5116e08b9e62b3bfa1b84096b44f830fb8519c0",
+      "src/repo2demo/evaluate.py": "88e53fc6e445e6afdee0d70bbcc3891849a439d06419d8aec4979b85b7a18d4f",
+      "src/repo2demo/execute.py": "873292b61fe8647a89635a8f4b86bf146c9a3f857e7f2b8867000f41f9f8130a",
+      "src/repo2demo/functionality.py": "9ad2a7ddfbf4a63fde2aca89d6c00b9f4f6f1a878ef7f17f695f5d330104ed85",
+      "src/repo2demo/ingest.py": "0842b1a368ebfd6308c9acf14709433d58e530068530289eb7122bbd8c579750",
+      "src/repo2demo/llm.py": "d3e2b28fb68292094316516563e343e5a66481d5b6481ada7f359a53e1f09139",
+      "src/repo2demo/llm_worker.py": "741128fac6d2eda4a1be8cfbec35a099579721b41c75f23829814bef0ed83b8f",
+      "src/repo2demo/models.py": "271f2bc022a92009745b5a02ac84b5385fc8950f3ba99c13161825769ceddf4d",
+      "src/repo2demo/narrate.py": "5a68debb1235565790cb3b790ec9c6d11fe9f18d47b6ec6e8bcb0e854fbee02c",
+      "src/repo2demo/pipeline.py": "cc06d22053b020cd5ce5226936157196b8566ad458bcb6511659ed903539d002",
+      "src/repo2demo/plan.py": "febfa1fb458e53850ae25917f0ba14a7690d4af1ceed608eef7b9d474d7fc133",
+      "src/repo2demo/prompts/functionality.txt": "3e1b11ee6d34808e36937fb24df662119db0cbb9ddc999d4555bb89e2fc8c83e",
+      "src/repo2demo/prompts/narrate.txt": "d2da5fb53023f32523a0927e513b32be1845a45cfab9d564c3f9d5840d9eb1d3",
+      "src/repo2demo/prompts/plan.txt": "a6bf088a1668b48374bc696ec89bf506845f2cdfbd3ba01d4a8de1a17816caf9",
+      "src/repo2demo/prompts/verify.txt": "46d51d9436ce4639ff51a4e19e21204a19564a5213d3e8e673034735e8797e39",
+      "src/repo2demo/record.py": "3fdabc1a479b3c487e8d0b7772d3b0718c6eb94b4769616898490649659a330d",
+      "src/repo2demo/repair.py": "521ffb970a2638f917dc12cad3e118baee020ee6ae2c42408aeca8c3fe295440",
+      "src/repo2demo/runtime/browser.Dockerfile": "d2cc2342b16dd6bf6317ef0766b6b37d14b84963c541b3adfb6a3b257c2279fa",
+      "src/repo2demo/runtime/python.Dockerfile": "6ccedd71c53dd19c6d6a9d74b0f7a2a6257c7eb0d85077dc749a2759ff9944bf",
+      "src/repo2demo/security.py": "aa030522f6af53627bdedbb27d3ca594752a236b578a1714b0d8d5a891ca0c93",
+      "src/repo2demo/structured.py": "ee332f8b317c65ad294015ee56d28b50ebf33dff620d764863e5bd41d49c84f6"
+    }
+  },
+  "model": {
+    "backend": "local",
+    "path": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+    "provenance": {
+      "model": "mlx-community/Qwen3.5-4B-MLX-4bit",
+      "revision": "32f3e8ecf65426fc3306969496342d504bfa13f3",
+      "license": "Apache-2.0"
+    },
+    "metadata_sha256": {
+      "._chat_template.jinja": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._model.safetensors.index.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._preprocessor_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._processor_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._repo2demo-provenance.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._tokenizer.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._tokenizer_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._video_preprocessor_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "._vocab.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "f3efc81b2ea8d96a45301037d3ccccbcccdef44a961845c87f286aaddbc6eaaa",
+      "model.safetensors.index.json": "52e534c41f7b97708329c85f762e5882bf48bd5955a422c6ae74eba321e6048a",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+      "repo2demo-provenance.json": "c47cf348ac214b535c1731744aef2a80491e3452af1359d7bad81b92a7f5b0c6",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182",
+      "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    },
+    "weight_files": [
+      {
+        "name": "._model.safetensors",
+        "bytes": 4096,
+        "mtime_ns": 1797248433230000000
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 3034300695,
+        "mtime_ns": 1797249546900000000
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.11.3",
+    "host": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "pydantic": "2.10.4",
+      "PyYAML": "6.0.3",
+      "Pillow": "11.3.0",
+      "imageio-ffmpeg": "0.6.0",
+      "pyte": "0.8.2",
+      "mlx": "0.32.5",
+      "mlx-lm": "0.31.3",
+      "outlines": "1.3.3",
+      "transformers": "5.27.1"
+    },
+    "images": {
+      "repo2demo-python:0.2": "sha256:60ff6c0c88d4dcd77eee85a51effa59e6a2282a7ec91eeec963bc4ec39258598",
+      "repo2demo-tools:0.2": "sha256:106e3c89d8aaf2a9c24fc1ac41ac7e2b8c414c285847408bcadfb0d436c2da47"
+    },
+    "disk_guard": "data",
+    "keep_model_warm": true
+  },
+  "manifests": {
+    "product-regression.json": "e95010616330381a26bdbc870e443158b3579f8d63479597dcd238c0770c951d",
+    "product-heldout.json": "858c11efdcc2a1e2eb5c35567963ecd41fd4b09f1afeef67e310d4db485b3119"
+  },
+  "policy": "No implementation, prompt, model, runtime or selected-case changes after this freeze. Existing outcomes are never force-overwritten."
+}

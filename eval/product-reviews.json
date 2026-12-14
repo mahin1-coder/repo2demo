@@ -300,5 +300,109 @@
       "A real request and response are visible, beyond construction or route registration alone.",
       "All three captions repeat the same response line."
     ]
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/pallets/itsdangerous",
+    "sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+    "video_sha256": "de170ec6480f16df2a73791309726845eb9103b41524a8f4f010f426d4542254",
+    "frames": [
+      3.3453606670002047,
+      6.149639625000418
+    ],
+    "sheet": "/private/tmp/repo2demo-review-pallets__itsdangerous-de170ec6480f.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001",
+      "L0002"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show URLSafeSerializer dumping the input dictionary into a signed URL-safe token, then loading that token and printing the recovered name itsdangerous. Source, computed token, and recovered field are readable together. Execution exits 0; editable installation and SOURCE_ORIGIN=file:///output/repo confirm the pinned target source. All four captions exactly cite L0001/L0002. This verifies this serialization/deserialization example only, not the whole library or a security assessment.",
+    "quality_observations": [
+      "Input, encoded token and recovered field remain visible together.",
+      "The long token appears in two captions but remains readable."
+    ],
+    "cohort": "fresh-held-out",
+    "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/mahmoud/boltons",
+    "sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+    "video_sha256": "7033cab8eea9532a5b500cc9fc12ad7bc408f462f8778450f1064337ed51b43f",
+    "frames": [
+      3.4464120839977115,
+      6.250567250997847
+    ],
+    "sheet": "/private/tmp/repo2demo-review-mahmoud__boltons-7033cab8eea9.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001",
+      "L0002"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show boltons.funcutils.format_invocation formatting literal call-name/argument inputs into the computed strings d() and f('a', 'b'). Source and both results are readable together. These are formatted call representations, not execution of functions d or f. The Boltons formatting function itself executes successfully, exits 0, and comes from the editable pinned clone with recorded SOURCE_ORIGIN=file:///output/repo. Four captions exactly cite L0001/L0002. This verifies this formatting utility only.",
+    "quality_observations": [
+      "Both literal inputs and computed formatted representations are visible.",
+      "The four captions repeat the two short results."
+    ],
+    "cohort": "fresh-held-out",
+    "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/pygments/pygments",
+    "sha": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+    "video_sha256": "33dc887ea01aab69d1a14228c1bf57ebd2d2fda1f797ca59a65d96be04be3d3f",
+    "frames": [
+      3.9326541260008527,
+      6.737008834003063
+    ],
+    "sheet": "/private/tmp/repo2demo-review-pygments__pygments-33dc887ea01a.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001",
+      "L0002",
+      "L0003"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show Pygments highlight processing a Python function string with PythonLexer and HtmlFormatter, then printing computed HTML with token-class spans for keywords, function name, punctuation, built-in print, and string content. Source and generated markup are visible together. This is HTML generation shown as text, not a browser-rendered highlighting claim. Execution exits 0, editable-source provenance is local, and captions exactly cite L0001/L0002/L0003. This verifies this highlighting-to-HTML example only.",
+    "quality_observations": [
+      "Input code and generated token-class markup remain visible together.",
+      "Long HTML output and captions wrap across rows; they are readable but visually dense."
+    ],
+    "cohort": "fresh-held-out",
+    "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+  },
+  {
+    "protocol": "functional-execution-v2",
+    "repo": "https://github.com/google/python-fire",
+    "sha": "716bbc23d7eca949fdb682172283c8d18f742cb6",
+    "video_sha256": "fb2d7558498924d3489bdacb03a40dd95a8df2e8e3bc367db7026806d5761799",
+    "frames": [
+      3.959622376001062,
+      6.768031833998975
+    ],
+    "sheet": "/private/tmp/repo2demo-review-google__python-fire-fb2d75584989.png",
+    "reviewer": "agent review_execution",
+    "human_review": false,
+    "fixture": false,
+    "evidence_ids": [
+      "L0001"
+    ],
+    "functional_success": true,
+    "reason": "Actual decoded frames show fire.Fire(hello) invoking a callback using its default name='World' and displaying the returned Hello World! string. Source and returned output are visible together. Execution exits 0, the target is installed editable from the pinned clone, and SOURCE_ORIGIN=file:///output/repo is recorded. Three captions exactly cite L0001. This verifies no-argument callback dispatch and return-value display only; it does not demonstrate argument parsing or broader CLI behavior.",
+    "quality_observations": [
+      "Readable source shows the actual Fire call rather than a direct callback invocation.",
+      "The three captions repeat the same greeting."
+    ],
+    "cohort": "fresh-held-out",
+    "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
   }
 ]

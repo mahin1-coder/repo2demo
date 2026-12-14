@@ -26,19 +26,21 @@
     "held-out": {
       "label": "Fresh held-out",
       "selected": 5,
-      "completed": 0,
-      "artifact_successes": 0,
+      "completed": 5,
+      "artifact_successes": 4,
       "awaiting_review": 0,
-      "successes": 0,
-      "success_rate": null,
-      "final": false,
-      "failures": {},
-      "caption_grounding": {
-        "proposed": 0,
-        "supported": 0,
-        "pass_rate": null
+      "successes": 4,
+      "success_rate": 0.8,
+      "final": true,
+      "failures": {
+        "unclear": 1
       },
-      "pipeline_functional_successes": 0
+      "caption_grounding": {
+        "proposed": 14,
+        "supported": 14,
+        "pass_rate": 1.0
+      },
+      "pipeline_functional_successes": 4
     }
   },
   "records": [
@@ -5749,8 +5751,1776 @@
       "functional_review": null,
       "pipeline_functional_success": false,
       "manual_review_pending": false
+    },
+    {
+      "repo": "pallets/itsdangerous",
+      "split": "held-out",
+      "cohort": "fresh-held-out",
+      "protocol": "functional-execution-v2",
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/3cac96c7aa1d1736",
+      "source": "https://github.com/pallets/itsdangerous",
+      "sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "checked_out_sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "success": true,
+      "attempts": 1,
+      "failure_category": null,
+      "duration_seconds": 292.078,
+      "grounding": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "errors": [],
+            "verifier": {
+              "supported": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "reasons": [
+                "The quote matches the text in evidence L0001 exactly.",
+                "The quote matches the text in evidence L0002 exactly.",
+                "The quote matches the text in evidence L0001 exactly.",
+                "The quote matches the text in evidence L0002 exactly."
+              ]
+            },
+            "captions": [
+              {
+                "text": "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.IUPWREJe45i5YC08DxkPQ4y56ps",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.IUPWREJe45i5YC08DxkPQ4y56ps"
+              },
+              {
+                "text": "itsdangerous",
+                "line_ids": [
+                  "L0002"
+                ],
+                "quote": "itsdangerous"
+              },
+              {
+                "text": "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.IUPWREJe45i5YC08DxkPQ4y56ps",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.IUPWREJe45i5YC08DxkPQ4y56ps"
+              },
+              {
+                "text": "itsdangerous",
+                "line_ids": [
+                  "L0002"
+                ],
+                "quote": "itsdangerous"
+              }
+            ]
+          }
+        ],
+        "proposed": 4,
+        "supported": 4,
+        "pass_rate": 1.0,
+        "final_pass_rate": 1.0
+      },
+      "artifacts": {
+        "video": "/Volumes/Untitled/repo2demo/product/benchmark/pallets__itsdangerous/demo.mp4",
+        "social": "/Volumes/Untitled/repo2demo/product/benchmark/pallets__itsdangerous/social.mp4",
+        "gif": "/Volumes/Untitled/repo2demo/product/benchmark/pallets__itsdangerous/demo.gif",
+        "gif_start_seconds": 3,
+        "gif_excerpt_seconds": 10,
+        "fps": 12,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "speed": 1.0
+      },
+      "name": "itsdangerous",
+      "configuration": {
+        "backend": "local",
+        "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+        "backend_identity": {
+          "backend": "local",
+          "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+          "files": [
+            [
+              "._chat_template.jinja",
+              4096,
+              1797248433150000000
+            ],
+            [
+              "._config.json",
+              4096,
+              1797248433220000000
+            ],
+            [
+              "._model.safetensors",
+              4096,
+              1797248433230000000
+            ],
+            [
+              "._model.safetensors.index.json",
+              4096,
+              1797248433580000000
+            ],
+            [
+              "._preprocessor_config.json",
+              4096,
+              1797248433700000000
+            ],
+            [
+              "._processor_config.json",
+              4096,
+              1797248433870000000
+            ],
+            [
+              "._repo2demo-provenance.json",
+              4096,
+              1797249547440000000
+            ],
+            [
+              "._tokenizer.json",
+              4096,
+              1797248433950000000
+            ],
+            [
+              "._tokenizer_config.json",
+              4096,
+              1797248435920000000
+            ],
+            [
+              "._video_preprocessor_config.json",
+              4096,
+              1797248436180000000
+            ],
+            [
+              "._vocab.json",
+              4096,
+              1797248436540000000
+            ],
+            [
+              "chat_template.jinja",
+              7756,
+              1797248433200000000
+            ],
+            [
+              "config.json",
+              3366,
+              1797248433310000000
+            ],
+            [
+              "model.safetensors",
+              3034300695,
+              1797249546900000000
+            ],
+            [
+              "model.safetensors.index.json",
+              101944,
+              1797248433640000000
+            ],
+            [
+              "preprocessor_config.json",
+              390,
+              1797248433780000000
+            ],
+            [
+              "processor_config.json",
+              1300,
+              1797248433930000000
+            ],
+            [
+              "repo2demo-provenance.json",
+              136,
+              1797249547440000000
+            ],
+            [
+              "tokenizer.json",
+              19989343,
+              1797248435630000000
+            ],
+            [
+              "tokenizer_config.json",
+              1139,
+              1797248436020000000
+            ],
+            [
+              "video_preprocessor_config.json",
+              385,
+              1797248436340000000
+            ],
+            [
+              "vocab.json",
+              6722759,
+              1797249385050000000
+            ]
+          ]
+        },
+        "timeout": 600,
+        "keep_model_warm": true,
+        "local_decoding": "Outlines JSON schema"
+      },
+      "functional_check": {
+        "functional": true,
+        "evidence_ids": [
+          "L0001",
+          "L0002"
+        ],
+        "reason": "The output demonstrates the core serialization and deserialization functionality of the `URLSafeSerializer` class: the first line shows the successful generation of a URL-safe signed token from the input dictionary, and the second line confirms the correct retrieval of the 'name' field from the deserialized token.",
+        "deterministic_errors": [],
+        "reviewer": "separate local-model skeptic; not an independent human"
+      },
+      "video_sha256": "de170ec6480f16df2a73791309726845eb9103b41524a8f4f010f426d4542254",
+      "expected_checks": {
+        "all_matched": false,
+        "checks": [
+          {
+            "command": 0,
+            "predicted": [
+              "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.6YP6T0BaO67XP--9UzTrmurXSmg",
+              "itsdangerous"
+            ],
+            "missing": [
+              "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.6YP6T0BaO67XP--9UzTrmurXSmg"
+            ],
+            "matched": false
+          }
+        ],
+        "policy": "Predictions are advisory; recorded output is authoritative. Functional benchmark success requires a separate frame review."
+      },
+      "installed_commands": [
+        "/usr/local/bin/python -m venv --without-pip --system-site-packages /output/venv",
+        "/usr/local/bin/python -I -c 'import os\nfrom pathlib import Path\ndirectory=Path('\"'\"'/output/venv/bin'\"'\"')\nscript='\"'\"'#!/bin/sh\\nexec /output/venv/bin/python -m pip \"$@\"\\n'\"'\"'\nfor name in ('\"'\"'pip'\"'\"','\"'\"'pip3'\"'\"','\"'\"'pip3.11'\"'\"'):\n    descriptor=os.open(directory/name,os.O_WRONLY|os.O_CREAT|os.O_EXCL|getattr(os,'\"'\"'O_NOFOLLOW'\"'\"',0),0o755)\n    with os.fdopen(descriptor,'\"'\"'w'\"'\"',encoding='\"'\"'utf-8'\"'\"') as output:\n        output.write(script)\n'",
+        "pip install -e .",
+        "pip install httpx"
+      ],
+      "source_provenance": [
+        {
+          "kind": "command",
+          "t": 4.583002009894699e-06,
+          "index": 0,
+          "data": "$ python -I -c 'from pathlib import Path\r\nfrom urllib.parse import urlparse, unquote\r\nimport importlib.metadata as metadata\r\nimport json\r\nroot = Path('\"'\"'/output/repo'\"'\"')\r\norigins = []\r\nfor distribution in metadata.distributions():\r\n    try:\r\n        direct = json.loads(distribution.read_text('\"'\"'direct_url.json'\"'\"') or '\"'\"'{}'\"'\"').get('\"'\"'url'\"'\"', '\"'\"''\"'\"')\r\n        if direct:\r\n            parsed = urlparse(direct)\r\n            if parsed.scheme != '\"'\"'file'\"'\"' or parsed.netloc not in ('\"'\"''\"'\"', '\"'\"'localhost'\"'\"'):\r\n                continue\r\n            location = Path(unquote(parsed.path)).resolve()\r\n        else:\r\n            location = Path(distribution.locate_file('\"'\"''\"'\"')).resolve()\r\n        if location.is_relative_to(root):\r\n            origins.append(location.as_uri())\r\n    except (ValueError, TypeError, OSError):\r\n        continue\r\nassert origins, '\"'\"'No installed distribution originates from cloned source'\"'\"'\r\nprint('\"'\"'SOURCE_ORIGIN='\"'\"' + '\"'\"','\"'\"'.join(sorted(set(origins))))\r\n'\r\n"
+        },
+        {
+          "kind": "output",
+          "t": 0.1692546250014857,
+          "index": 0,
+          "data": "SOURCE_ORIGIN=file:///output/repo\r\n"
+        },
+        {
+          "kind": "exit",
+          "t": 0.17410741700223298,
+          "index": 0,
+          "code": 0,
+          "data": ""
+        }
+      ],
+      "plan": {
+        "project_type": "Python library",
+        "install": [
+          "pip install -e .",
+          "pip install httpx"
+        ],
+        "demos": [
+          {
+            "python": null,
+            "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"from itsdangerous import URLSafeSerializer\\ns = URLSafeSerializer('\"'\"'secret'\"'\"', '\"'\"'auth'\"'\"')\\ntoken = s.dumps({'\"'\"'id'\"'\"': 5, '\"'\"'name'\"'\"': '\"'\"'itsdangerous'\"'\"'})\\nprint(token)\\ndata = s.loads(token)\\nprint(data['\"'\"'name'\"'\"'])\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+            "expected": "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.6YP6T0BaO67XP--9UzTrmurXSmg\nitsdangerous",
+            "success_contains": [
+              "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.6YP6T0BaO67XP--9UzTrmurXSmg",
+              "itsdangerous"
+            ]
+          }
+        ],
+        "story": "Demonstrate URLSafeSerializer encoding and decoding with a small payload",
+        "files": {},
+        "server": null,
+        "port": 8000,
+        "path": "/",
+        "interactions": [],
+        "requires_credentials": false,
+        "requires_gpu": false,
+        "requires_input_data": false,
+        "dockerfile": null
+      },
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "stage": "run",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install httpx"
+            ],
+            "demos": [
+              {
+                "python": null,
+                "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"from itsdangerous import URLSafeSerializer\\ns = URLSafeSerializer('\"'\"'secret'\"'\"', '\"'\"'auth'\"'\"')\\ntoken = s.dumps({'\"'\"'id'\"'\"': 5, '\"'\"'name'\"'\"': '\"'\"'itsdangerous'\"'\"'})\\nprint(token)\\ndata = s.loads(token)\\nprint(data['\"'\"'name'\"'\"'])\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+                "expected": "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.6YP6T0BaO67XP--9UzTrmurXSmg\nitsdangerous",
+                "success_contains": [
+                  "eyJpZCI6NSwibmFtZSI6Iml0c2Rhbmdlcm91cyJ9.6YP6T0BaO67XP--9UzTrmurXSmg",
+                  "itsdangerous"
+                ]
+              }
+            ],
+            "story": "Demonstrate URLSafeSerializer encoding and decoding with a small payload",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": true,
+          "duration_seconds": 273.2390757079993
+        }
+      ],
+      "fingerprint": "74760c77655362e30b0189bfd9d13c05bde48c79e425c0d0d324cb9ff9ed1a16",
+      "artifact_success": true,
+      "functional_review": {
+        "protocol": "functional-execution-v2",
+        "repo": "https://github.com/pallets/itsdangerous",
+        "sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+        "video_sha256": "de170ec6480f16df2a73791309726845eb9103b41524a8f4f010f426d4542254",
+        "frames": [
+          3.3453606670002047,
+          6.149639625000418
+        ],
+        "sheet": "/private/tmp/repo2demo-review-pallets__itsdangerous-de170ec6480f.png",
+        "reviewer": "agent review_execution",
+        "human_review": false,
+        "fixture": false,
+        "evidence_ids": [
+          "L0001",
+          "L0002"
+        ],
+        "functional_success": true,
+        "reason": "Actual decoded frames show URLSafeSerializer dumping the input dictionary into a signed URL-safe token, then loading that token and printing the recovered name itsdangerous. Source, computed token, and recovered field are readable together. Execution exits 0; editable installation and SOURCE_ORIGIN=file:///output/repo confirm the pinned target source. All four captions exactly cite L0001/L0002. This verifies this serialization/deserialization example only, not the whole library or a security assessment.",
+        "quality_observations": [
+          "Input, encoded token and recovered field remain visible together.",
+          "The long token appears in two captions but remains readable."
+        ],
+        "cohort": "fresh-held-out",
+        "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+      },
+      "pipeline_functional_success": true,
+      "manual_review_pending": false
+    },
+    {
+      "repo": "mahmoud/boltons",
+      "split": "held-out",
+      "cohort": "fresh-held-out",
+      "protocol": "functional-execution-v2",
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/1b5e765411066936",
+      "source": "https://github.com/mahmoud/boltons",
+      "sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "checked_out_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "success": true,
+      "attempts": 1,
+      "failure_category": null,
+      "duration_seconds": 203.669,
+      "grounding": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "errors": [],
+            "verifier": {
+              "supported": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "reasons": [
+                "The text 'd()' appears in evidence L0001 with kind 'output'.",
+                "The text 'f('a', 'b')' appears in evidence L0002 with kind 'output'.",
+                "The text 'd()' appears in evidence L0001 with kind 'output'.",
+                "The text 'f('a', 'b')' appears in evidence L0002 with kind 'output'."
+              ]
+            },
+            "captions": [
+              {
+                "text": "d()",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "d()"
+              },
+              {
+                "text": "f('a', 'b')",
+                "line_ids": [
+                  "L0002"
+                ],
+                "quote": "f('a', 'b')"
+              },
+              {
+                "text": "d()",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "d()"
+              },
+              {
+                "text": "f('a', 'b')",
+                "line_ids": [
+                  "L0002"
+                ],
+                "quote": "f('a', 'b')"
+              }
+            ]
+          }
+        ],
+        "proposed": 4,
+        "supported": 4,
+        "pass_rate": 1.0,
+        "final_pass_rate": 1.0
+      },
+      "artifacts": {
+        "video": "/Volumes/Untitled/repo2demo/product/benchmark/mahmoud__boltons/demo.mp4",
+        "social": "/Volumes/Untitled/repo2demo/product/benchmark/mahmoud__boltons/social.mp4",
+        "gif": "/Volumes/Untitled/repo2demo/product/benchmark/mahmoud__boltons/demo.gif",
+        "gif_start_seconds": 3,
+        "gif_excerpt_seconds": 10,
+        "fps": 12,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "speed": 1.0
+      },
+      "name": "boltons",
+      "configuration": {
+        "backend": "local",
+        "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+        "backend_identity": {
+          "backend": "local",
+          "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+          "files": [
+            [
+              "._chat_template.jinja",
+              4096,
+              1797248433150000000
+            ],
+            [
+              "._config.json",
+              4096,
+              1797248433220000000
+            ],
+            [
+              "._model.safetensors",
+              4096,
+              1797248433230000000
+            ],
+            [
+              "._model.safetensors.index.json",
+              4096,
+              1797248433580000000
+            ],
+            [
+              "._preprocessor_config.json",
+              4096,
+              1797248433700000000
+            ],
+            [
+              "._processor_config.json",
+              4096,
+              1797248433870000000
+            ],
+            [
+              "._repo2demo-provenance.json",
+              4096,
+              1797249547440000000
+            ],
+            [
+              "._tokenizer.json",
+              4096,
+              1797248433950000000
+            ],
+            [
+              "._tokenizer_config.json",
+              4096,
+              1797248435920000000
+            ],
+            [
+              "._video_preprocessor_config.json",
+              4096,
+              1797248436180000000
+            ],
+            [
+              "._vocab.json",
+              4096,
+              1797248436540000000
+            ],
+            [
+              "chat_template.jinja",
+              7756,
+              1797248433200000000
+            ],
+            [
+              "config.json",
+              3366,
+              1797248433310000000
+            ],
+            [
+              "model.safetensors",
+              3034300695,
+              1797249546900000000
+            ],
+            [
+              "model.safetensors.index.json",
+              101944,
+              1797248433640000000
+            ],
+            [
+              "preprocessor_config.json",
+              390,
+              1797248433780000000
+            ],
+            [
+              "processor_config.json",
+              1300,
+              1797248433930000000
+            ],
+            [
+              "repo2demo-provenance.json",
+              136,
+              1797249547440000000
+            ],
+            [
+              "tokenizer.json",
+              19989343,
+              1797248435630000000
+            ],
+            [
+              "tokenizer_config.json",
+              1139,
+              1797248436020000000
+            ],
+            [
+              "video_preprocessor_config.json",
+              385,
+              1797248436340000000
+            ],
+            [
+              "vocab.json",
+              6722759,
+              1797249385050000000
+            ]
+          ]
+        },
+        "timeout": 600,
+        "keep_model_warm": true,
+        "local_decoding": "Outlines JSON schema"
+      },
+      "functional_check": {
+        "functional": true,
+        "evidence_ids": [
+          "L0001",
+          "L0002"
+        ],
+        "reason": "The output demonstrates the `format_invocation` function from `boltons.funcutils` successfully transforming Python function call syntax strings into formatted representations ('d()' and 'f('a', 'b')'), confirming the library's formatting logic is active.",
+        "deterministic_errors": [],
+        "reviewer": "separate local-model skeptic; not an independent human"
+      },
+      "video_sha256": "7033cab8eea9532a5b500cc9fc12ad7bc408f462f8778450f1064337ed51b43f",
+      "expected_checks": {
+        "all_matched": true,
+        "checks": [
+          {
+            "command": 0,
+            "predicted": [
+              "d()",
+              "f('a', 'b')",
+              "d()",
+              "f('a', 'b')"
+            ],
+            "missing": [],
+            "matched": true
+          }
+        ],
+        "policy": "Predictions are advisory; recorded output is authoritative. Functional benchmark success requires a separate frame review."
+      },
+      "installed_commands": [
+        "/usr/local/bin/python -m venv --without-pip --system-site-packages /output/venv",
+        "/usr/local/bin/python -I -c 'import os\nfrom pathlib import Path\ndirectory=Path('\"'\"'/output/venv/bin'\"'\"')\nscript='\"'\"'#!/bin/sh\\nexec /output/venv/bin/python -m pip \"$@\"\\n'\"'\"'\nfor name in ('\"'\"'pip'\"'\"','\"'\"'pip3'\"'\"','\"'\"'pip3.11'\"'\"'):\n    descriptor=os.open(directory/name,os.O_WRONLY|os.O_CREAT|os.O_EXCL|getattr(os,'\"'\"'O_NOFOLLOW'\"'\"',0),0o755)\n    with os.fdopen(descriptor,'\"'\"'w'\"'\"',encoding='\"'\"'utf-8'\"'\"') as output:\n        output.write(script)\n'",
+        "pip install -e .",
+        "pip install pytest"
+      ],
+      "source_provenance": [
+        {
+          "kind": "command",
+          "t": 5.999998393235728e-06,
+          "index": 0,
+          "data": "$ python -I -c 'from pathlib import Path\r\nfrom urllib.parse import urlparse, unquote\r\nimport importlib.metadata as metadata\r\nimport json\r\nroot = Path('\"'\"'/output/repo'\"'\"')\r\norigins = []\r\nfor distribution in metadata.distributions():\r\n    try:\r\n        direct = json.loads(distribution.read_text('\"'\"'direct_url.json'\"'\"') or '\"'\"'{}'\"'\"').get('\"'\"'url'\"'\"', '\"'\"''\"'\"')\r\n        if direct:\r\n            parsed = urlparse(direct)\r\n            if parsed.scheme != '\"'\"'file'\"'\"' or parsed.netloc not in ('\"'\"''\"'\"', '\"'\"'localhost'\"'\"'):\r\n                continue\r\n            location = Path(unquote(parsed.path)).resolve()\r\n        else:\r\n            location = Path(distribution.locate_file('\"'\"''\"'\"')).resolve()\r\n        if location.is_relative_to(root):\r\n            origins.append(location.as_uri())\r\n    except (ValueError, TypeError, OSError):\r\n        continue\r\nassert origins, '\"'\"'No installed distribution originates from cloned source'\"'\"'\r\nprint('\"'\"'SOURCE_ORIGIN='\"'\"' + '\"'\"','\"'\"'.join(sorted(set(origins))))\r\n'\r\n"
+        },
+        {
+          "kind": "output",
+          "t": 0.4286424169986276,
+          "index": 0,
+          "data": "SOURCE_ORIGIN=file:///output/repo\r\n"
+        },
+        {
+          "kind": "exit",
+          "t": 0.43675966699811397,
+          "index": 0,
+          "code": 0,
+          "data": ""
+        }
+      ],
+      "plan": {
+        "project_type": "Python library",
+        "install": [
+          "pip install -e .",
+          "pip install pytest"
+        ],
+        "demos": [
+          {
+            "python": null,
+            "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"from boltons.funcutils import format_invocation\\nprint(format_invocation('\"'\"'d'\"'\"'))\\nprint(format_invocation('\"'\"'f'\"'\"', ('\"'\"'a'\"'\"', '\"'\"'b'\"'\"')))\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+            "expected": "d()\nf('a', 'b')",
+            "success_contains": [
+              "d()",
+              "f('a', 'b')",
+              "d()",
+              "f('a', 'b')"
+            ]
+          }
+        ],
+        "story": "Demonstrate boltons.funcutils.format_invocation with literal inputs",
+        "files": {},
+        "server": null,
+        "port": 8000,
+        "path": "/",
+        "interactions": [],
+        "requires_credentials": false,
+        "requires_gpu": false,
+        "requires_input_data": false,
+        "dockerfile": null
+      },
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "stage": "run",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install pytest"
+            ],
+            "demos": [
+              {
+                "python": null,
+                "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"from boltons.funcutils import format_invocation\\nprint(format_invocation('\"'\"'d'\"'\"'))\\nprint(format_invocation('\"'\"'f'\"'\"', ('\"'\"'a'\"'\"', '\"'\"'b'\"'\"')))\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+                "expected": "d()\nf('a', 'b')",
+                "success_contains": [
+                  "d()",
+                  "f('a', 'b')",
+                  "d()",
+                  "f('a', 'b')"
+                ]
+              }
+            ],
+            "story": "Demonstrate boltons.funcutils.format_invocation with literal inputs",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": true,
+          "duration_seconds": 176.36232749999908
+        }
+      ],
+      "fingerprint": "c37d5bc4a37a9220bb08fdb0329753d7329db6d0d33303805dd05de92c4c5c32",
+      "artifact_success": true,
+      "functional_review": {
+        "protocol": "functional-execution-v2",
+        "repo": "https://github.com/mahmoud/boltons",
+        "sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+        "video_sha256": "7033cab8eea9532a5b500cc9fc12ad7bc408f462f8778450f1064337ed51b43f",
+        "frames": [
+          3.4464120839977115,
+          6.250567250997847
+        ],
+        "sheet": "/private/tmp/repo2demo-review-mahmoud__boltons-7033cab8eea9.png",
+        "reviewer": "agent review_execution",
+        "human_review": false,
+        "fixture": false,
+        "evidence_ids": [
+          "L0001",
+          "L0002"
+        ],
+        "functional_success": true,
+        "reason": "Actual decoded frames show boltons.funcutils.format_invocation formatting literal call-name/argument inputs into the computed strings d() and f('a', 'b'). Source and both results are readable together. These are formatted call representations, not execution of functions d or f. The Boltons formatting function itself executes successfully, exits 0, and comes from the editable pinned clone with recorded SOURCE_ORIGIN=file:///output/repo. Four captions exactly cite L0001/L0002. This verifies this formatting utility only.",
+        "quality_observations": [
+          "Both literal inputs and computed formatted representations are visible.",
+          "The four captions repeat the two short results."
+        ],
+        "cohort": "fresh-held-out",
+        "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+      },
+      "pipeline_functional_success": true,
+      "manual_review_pending": false
+    },
+    {
+      "repo": "pygments/pygments",
+      "split": "held-out",
+      "cohort": "fresh-held-out",
+      "protocol": "functional-execution-v2",
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/d7f5c13dd1fc0166",
+      "source": "https://github.com/pygments/pygments",
+      "sha": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+      "checked_out_sha": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+      "success": true,
+      "attempts": 1,
+      "failure_category": null,
+      "duration_seconds": 387.334,
+      "grounding": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "errors": [],
+            "verifier": {
+              "supported": [
+                true,
+                true,
+                true
+              ],
+              "reasons": [
+                "The text in L0001 matches the evidence line L0001 exactly.",
+                "The text in L0002 matches the evidence line L0002 exactly.",
+                "The text in L0003 matches the evidence line L0003 exactly."
+              ]
+            },
+            "captions": [
+              {
+                "text": "<div class=\"highlight\"><pre><span></span><span class=\"k\">def</span><span class=\"w\"> </span><span class=\"nf\">hello</span><span class=\"p\">():</span>",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "<div class=\"highlight\"><pre><span></span><span class=\"k\">def</span><span class=\"w\"> </span><span class=\"nf\">hello</span><span class=\"p\">():</span>"
+              },
+              {
+                "text": "    <span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"s1\">'world'</span><span class=\"p\">)</span>",
+                "line_ids": [
+                  "L0002"
+                ],
+                "quote": "    <span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"s1\">'world'</span><span class=\"p\">)</span>"
+              },
+              {
+                "text": "</pre></div>",
+                "line_ids": [
+                  "L0003"
+                ],
+                "quote": "</pre></div>"
+              }
+            ]
+          }
+        ],
+        "proposed": 3,
+        "supported": 3,
+        "pass_rate": 1.0,
+        "final_pass_rate": 1.0
+      },
+      "artifacts": {
+        "video": "/Volumes/Untitled/repo2demo/product/benchmark/pygments__pygments/demo.mp4",
+        "social": "/Volumes/Untitled/repo2demo/product/benchmark/pygments__pygments/social.mp4",
+        "gif": "/Volumes/Untitled/repo2demo/product/benchmark/pygments__pygments/demo.gif",
+        "gif_start_seconds": 3,
+        "gif_excerpt_seconds": 10,
+        "fps": 12,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "speed": 1.0
+      },
+      "name": "pygments",
+      "configuration": {
+        "backend": "local",
+        "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+        "backend_identity": {
+          "backend": "local",
+          "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+          "files": [
+            [
+              "._chat_template.jinja",
+              4096,
+              1797248433150000000
+            ],
+            [
+              "._config.json",
+              4096,
+              1797248433220000000
+            ],
+            [
+              "._model.safetensors",
+              4096,
+              1797248433230000000
+            ],
+            [
+              "._model.safetensors.index.json",
+              4096,
+              1797248433580000000
+            ],
+            [
+              "._preprocessor_config.json",
+              4096,
+              1797248433700000000
+            ],
+            [
+              "._processor_config.json",
+              4096,
+              1797248433870000000
+            ],
+            [
+              "._repo2demo-provenance.json",
+              4096,
+              1797249547440000000
+            ],
+            [
+              "._tokenizer.json",
+              4096,
+              1797248433950000000
+            ],
+            [
+              "._tokenizer_config.json",
+              4096,
+              1797248435920000000
+            ],
+            [
+              "._video_preprocessor_config.json",
+              4096,
+              1797248436180000000
+            ],
+            [
+              "._vocab.json",
+              4096,
+              1797248436540000000
+            ],
+            [
+              "chat_template.jinja",
+              7756,
+              1797248433200000000
+            ],
+            [
+              "config.json",
+              3366,
+              1797248433310000000
+            ],
+            [
+              "model.safetensors",
+              3034300695,
+              1797249546900000000
+            ],
+            [
+              "model.safetensors.index.json",
+              101944,
+              1797248433640000000
+            ],
+            [
+              "preprocessor_config.json",
+              390,
+              1797248433780000000
+            ],
+            [
+              "processor_config.json",
+              1300,
+              1797248433930000000
+            ],
+            [
+              "repo2demo-provenance.json",
+              136,
+              1797249547440000000
+            ],
+            [
+              "tokenizer.json",
+              19989343,
+              1797248435630000000
+            ],
+            [
+              "tokenizer_config.json",
+              1139,
+              1797248436020000000
+            ],
+            [
+              "video_preprocessor_config.json",
+              385,
+              1797248436340000000
+            ],
+            [
+              "vocab.json",
+              6722759,
+              1797249385050000000
+            ]
+          ]
+        },
+        "timeout": 600,
+        "keep_model_warm": true,
+        "local_decoding": "Outlines JSON schema"
+      },
+      "functional_check": {
+        "functional": true,
+        "evidence_ids": [
+          "L0001",
+          "L0002",
+          "L0003"
+        ],
+        "reason": "The output demonstrates the `highlight` function successfully transforming the input Python code string into an HTML string containing the specific Pygments syntax classes (e.g., `k`, `nf`, `p`, `s1`, `nb`) and HTML structure (`<div class=\"highlight\">`, `<pre>`, `<span>`), confirming the library's core transformation capability.",
+        "deterministic_errors": [],
+        "reviewer": "separate local-model skeptic; not an independent human"
+      },
+      "video_sha256": "33dc887ea01aab69d1a14228c1bf57ebd2d2fda1f797ca59a65d96be04be3d3f",
+      "expected_checks": {
+        "all_matched": false,
+        "checks": [
+          {
+            "command": 0,
+            "predicted": [
+              "<span class=\"k\">def</span>",
+              "<span class=\"s\">world</span>\" ] } ] } }"
+            ],
+            "missing": [
+              "<span class=\"s\">world</span>\" ] } ] } }"
+            ],
+            "matched": false
+          }
+        ],
+        "policy": "Predictions are advisory; recorded output is authoritative. Functional benchmark success requires a separate frame review."
+      },
+      "installed_commands": [
+        "/usr/local/bin/python -m venv --without-pip --system-site-packages /output/venv",
+        "/usr/local/bin/python -I -c 'import os\nfrom pathlib import Path\ndirectory=Path('\"'\"'/output/venv/bin'\"'\"')\nscript='\"'\"'#!/bin/sh\\nexec /output/venv/bin/python -m pip \"$@\"\\n'\"'\"'\nfor name in ('\"'\"'pip'\"'\"','\"'\"'pip3'\"'\"','\"'\"'pip3.11'\"'\"'):\n    descriptor=os.open(directory/name,os.O_WRONLY|os.O_CREAT|os.O_EXCL|getattr(os,'\"'\"'O_NOFOLLOW'\"'\"',0),0o755)\n    with os.fdopen(descriptor,'\"'\"'w'\"'\"',encoding='\"'\"'utf-8'\"'\"') as output:\n        output.write(script)\n'",
+        "pip install -e .",
+        "pip install httpx"
+      ],
+      "source_provenance": [
+        {
+          "kind": "command",
+          "t": 4.832996637560427e-06,
+          "index": 0,
+          "data": "$ python -I -c 'from pathlib import Path\r\nfrom urllib.parse import urlparse, unquote\r\nimport importlib.metadata as metadata\r\nimport json\r\nroot = Path('\"'\"'/output/repo'\"'\"')\r\norigins = []\r\nfor distribution in metadata.distributions():\r\n    try:\r\n        direct = json.loads(distribution.read_text('\"'\"'direct_url.json'\"'\"') or '\"'\"'{}'\"'\"').get('\"'\"'url'\"'\"', '\"'\"''\"'\"')\r\n        if direct:\r\n            parsed = urlparse(direct)\r\n            if parsed.scheme != '\"'\"'file'\"'\"' or parsed.netloc not in ('\"'\"''\"'\"', '\"'\"'localhost'\"'\"'):\r\n                continue\r\n            location = Path(unquote(parsed.path)).resolve()\r\n        else:\r\n            location = Path(distribution.locate_file('\"'\"''\"'\"')).resolve()\r\n        if location.is_relative_to(root):\r\n            origins.append(location.as_uri())\r\n    except (ValueError, TypeError, OSError):\r\n        continue\r\nassert origins, '\"'\"'No installed distribution originates from cloned source'\"'\"'\r\nprint('\"'\"'SOURCE_ORIGIN='\"'\"' + '\"'\"','\"'\"'.join(sorted(set(origins))))\r\n'\r\n"
+        },
+        {
+          "kind": "output",
+          "t": 0.1576377909987059,
+          "index": 0,
+          "data": "SOURCE_ORIGIN=file:///output/repo\r\n"
+        },
+        {
+          "kind": "exit",
+          "t": 0.16283179099991685,
+          "index": 0,
+          "code": 0,
+          "data": ""
+        }
+      ],
+      "plan": {
+        "project_type": "Python library",
+        "install": [
+          "pip install -e .",
+          "pip install httpx"
+        ],
+        "demos": [
+          {
+            "python": null,
+            "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source='\"'\"'from pygments import highlight\\nfrom pygments.lexers import PythonLexer\\nfrom pygments.formatters import HtmlFormatter\\n\\ncode = \"def hello():\\\\n    print(\\'\"'\"'world\\'\"'\"')\"\\n\\nresult = highlight(code, PythonLexer(), HtmlFormatter())\\nprint(result)'\"'\"'\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+            "expected": "HTML with syntax highlighted code",
+            "success_contains": [
+              "<span class=\"k\">def</span>",
+              "<span class=\"s\">world</span>\" ] } ] } }"
+            ]
+          }
+        ],
+        "story": "Highlight Python code using the library's highlight function with a PythonLexer and HtmlFormatter, printing the resulting HTML string.",
+        "files": {},
+        "server": null,
+        "port": 8000,
+        "path": "/",
+        "interactions": [],
+        "requires_credentials": false,
+        "requires_gpu": false,
+        "requires_input_data": false,
+        "dockerfile": null
+      },
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "stage": "run",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install httpx"
+            ],
+            "demos": [
+              {
+                "python": null,
+                "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source='\"'\"'from pygments import highlight\\nfrom pygments.lexers import PythonLexer\\nfrom pygments.formatters import HtmlFormatter\\n\\ncode = \"def hello():\\\\n    print(\\'\"'\"'world\\'\"'\"')\"\\n\\nresult = highlight(code, PythonLexer(), HtmlFormatter())\\nprint(result)'\"'\"'\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+                "expected": "HTML with syntax highlighted code",
+                "success_contains": [
+                  "<span class=\"k\">def</span>",
+                  "<span class=\"s\">world</span>\" ] } ] } }"
+                ]
+              }
+            ],
+            "story": "Highlight Python code using the library's highlight function with a PythonLexer and HtmlFormatter, printing the resulting HTML string.",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": true,
+          "duration_seconds": 252.2520130000048
+        }
+      ],
+      "fingerprint": "efaeb0821765da1f468ac6d967ff426392f9d89b966702240ba78986d46ac9d7",
+      "artifact_success": true,
+      "functional_review": {
+        "protocol": "functional-execution-v2",
+        "repo": "https://github.com/pygments/pygments",
+        "sha": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+        "video_sha256": "33dc887ea01aab69d1a14228c1bf57ebd2d2fda1f797ca59a65d96be04be3d3f",
+        "frames": [
+          3.9326541260008527,
+          6.737008834003063
+        ],
+        "sheet": "/private/tmp/repo2demo-review-pygments__pygments-33dc887ea01a.png",
+        "reviewer": "agent review_execution",
+        "human_review": false,
+        "fixture": false,
+        "evidence_ids": [
+          "L0001",
+          "L0002",
+          "L0003"
+        ],
+        "functional_success": true,
+        "reason": "Actual decoded frames show Pygments highlight processing a Python function string with PythonLexer and HtmlFormatter, then printing computed HTML with token-class spans for keywords, function name, punctuation, built-in print, and string content. Source and generated markup are visible together. This is HTML generation shown as text, not a browser-rendered highlighting claim. Execution exits 0, editable-source provenance is local, and captions exactly cite L0001/L0002/L0003. This verifies this highlighting-to-HTML example only.",
+        "quality_observations": [
+          "Input code and generated token-class markup remain visible together.",
+          "Long HTML output and captions wrap across rows; they are readable but visually dense."
+        ],
+        "cohort": "fresh-held-out",
+        "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+      },
+      "pipeline_functional_success": true,
+      "manual_review_pending": false
+    },
+    {
+      "repo": "miguelgrinberg/microdot",
+      "split": "held-out",
+      "cohort": "fresh-held-out",
+      "protocol": "functional-execution-v2",
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/4d2eb5c8a2965db5",
+      "source": "https://github.com/miguelgrinberg/microdot",
+      "sha": "1a8130b8808f13d6f3e10fed1ad7bbed0ce237f1",
+      "checked_out_sha": "1a8130b8808f13d6f3e10fed1ad7bbed0ce237f1",
+      "success": false,
+      "attempts": 3,
+      "failure_category": "unclear",
+      "duration_seconds": 545.04,
+      "grounding": null,
+      "artifacts": {},
+      "name": "microdot",
+      "configuration": {
+        "backend": "local",
+        "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+        "backend_identity": {
+          "backend": "local",
+          "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+          "files": [
+            [
+              "._chat_template.jinja",
+              4096,
+              1797248433150000000
+            ],
+            [
+              "._config.json",
+              4096,
+              1797248433220000000
+            ],
+            [
+              "._model.safetensors",
+              4096,
+              1797248433230000000
+            ],
+            [
+              "._model.safetensors.index.json",
+              4096,
+              1797248433580000000
+            ],
+            [
+              "._preprocessor_config.json",
+              4096,
+              1797248433700000000
+            ],
+            [
+              "._processor_config.json",
+              4096,
+              1797248433870000000
+            ],
+            [
+              "._repo2demo-provenance.json",
+              4096,
+              1797249547440000000
+            ],
+            [
+              "._tokenizer.json",
+              4096,
+              1797248433950000000
+            ],
+            [
+              "._tokenizer_config.json",
+              4096,
+              1797248435920000000
+            ],
+            [
+              "._video_preprocessor_config.json",
+              4096,
+              1797248436180000000
+            ],
+            [
+              "._vocab.json",
+              4096,
+              1797248436540000000
+            ],
+            [
+              "chat_template.jinja",
+              7756,
+              1797248433200000000
+            ],
+            [
+              "config.json",
+              3366,
+              1797248433310000000
+            ],
+            [
+              "model.safetensors",
+              3034300695,
+              1797249546900000000
+            ],
+            [
+              "model.safetensors.index.json",
+              101944,
+              1797248433640000000
+            ],
+            [
+              "preprocessor_config.json",
+              390,
+              1797248433780000000
+            ],
+            [
+              "processor_config.json",
+              1300,
+              1797248433930000000
+            ],
+            [
+              "repo2demo-provenance.json",
+              136,
+              1797249547440000000
+            ],
+            [
+              "tokenizer.json",
+              19989343,
+              1797248435630000000
+            ],
+            [
+              "tokenizer_config.json",
+              1139,
+              1797248436020000000
+            ],
+            [
+              "video_preprocessor_config.json",
+              385,
+              1797248436340000000
+            ],
+            [
+              "vocab.json",
+              6722759,
+              1797249385050000000
+            ]
+          ]
+        },
+        "timeout": 600,
+        "keep_model_warm": true,
+        "local_decoding": "Outlines JSON schema"
+      },
+      "error": "Python snippet (expressions displayed):\r\nfrom microdot import Microdot\r\nfrom werkzeug.test import Client\r\nfrom werkzeug.wrappers import Response\r\n\r\napp = Microdot()\r\n\r\n@app.route('/')\r\ndef index():\r\n    return {'hello': 'world'}\r\n\r\nclient = Client(app)\r\nresponse = client.get('/')\r\nprint(response.status_code, response.get_data(as_text=True))\r\nTraceback (most recent call last):\r\n  File \"<string>\", line 8, in <module>\r\n  File \"<repo2demo-snippet>\", line 12, in <module>\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 1166, in get\r\n    return self.open(*args, **kw)\r\n           ^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 1120, in open\r\n    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)\r\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 992, in run_wsgi_app\r\n    rv = run_wsgi_app(self.application, environ, buffered=buffered)\r\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 1268, in run_wsgi_app\r\n    app_rv = app(environ, start_response)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: 'Microdot' object is not callable\r\n",
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "stage": "run",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install werkzeug"
+            ],
+            "demos": [
+              {
+                "python": null,
+                "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"from microdot import Microdot\\nfrom werkzeug.test import Client\\nfrom werkzeug.wrappers import Response\\n\\napp = Microdot()\\n\\n@app.route('\"'\"'/'\"'\"')\\ndef index():\\n    return {'\"'\"'hello'\"'\"': '\"'\"'world'\"'\"'}\\n\\nclient = Client(app, Response)\\nresponse = client.get('\"'\"'/'\"'\"')\\nprint(response.status_code, response.get_data(as_text=True))\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+                "expected": "200 {\"hello\": \"world\"}",
+                "success_contains": [
+                  "200",
+                  "\"hello\": \"world\""
+                ]
+              }
+            ],
+            "story": "Demonstrate Microdot's basic routing and request handling using a WSGI test client to avoid server startup",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": false,
+          "error": "Latest observed failure:\nRoot-cause evidence from captured output:\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'Microdot' object is not callable\nFinal error:\nzeug/test.py\", line 1120, in open\r\n    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)\r\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 992, in run_wsgi_app\r\n    rv = run_wsgi_app(self.application, environ, buffered=buffered)\r\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 1268, in run_wsgi_app\r\n    app_rv = app(environ, start_response)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: 'Microdot' object is not callable\r\n",
+          "failure_category": "unclear",
+          "duration_seconds": 173.3140981250035
+        },
+        {
+          "attempt": 2,
+          "stage": "plan",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install werkzeug"
+            ],
+            "demos": [
+              {
+                "python": "from microdot import Microdot\nfrom werkzeug.test import Client\nfrom werkzeug.wrappers import Response\n\napp = Microdot()\n\n@app.route('/')\ndef index():\n    return {'hello': 'world'}\n\nclient = Client(app, Response)\nresponse = client.get('/')\nprint(response.status_code, response.get_data(as_text=True))",
+                "expected": "200 {\\\"hello\\\": \\\"world\\\"}",
+                "success_contains": [
+                  "200",
+                  "\\\"hello\\\": \\\"world\\\""
+                ]
+              }
+            ],
+            "story": "Demonstrate Microdot's basic routing and request handling using a WSGI test client to avoid server startup",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": false,
+          "error": "Latest observed failure:\nRoot-cause evidence from captured output:\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'Microdot' object is not callable\nFinal error:\nFinal error:\nzeug/test.py\", line 1120, in open\r\n    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)\r\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 992, in run_wsgi_app\r\n    rv = run_wsgi_app(self.application, environ, buffered=buffered)\r\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 1268, in run_wsgi_app\r\n    app_rv = app(environ, start_response)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: 'Microdot' object is not callable\r\n\n\nEarlier observed failures:\nAttempt 1: Root-cause evidence from captured output:\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'Microdot' object is not callable\nFina",
+          "failure_category": "unclear",
+          "duration_seconds": 165.7399887499996
+        },
+        {
+          "attempt": 3,
+          "stage": "run",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install werkzeug"
+            ],
+            "demos": [
+              {
+                "python": null,
+                "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"from microdot import Microdot\\nfrom werkzeug.test import Client\\nfrom werkzeug.wrappers import Response\\n\\napp = Microdot()\\n\\n@app.route('\"'\"'/'\"'\"')\\ndef index():\\n    return {'\"'\"'hello'\"'\"': '\"'\"'world'\"'\"'}\\n\\nclient = Client(app)\\nresponse = client.get('\"'\"'/'\"'\"')\\nprint(response.status_code, response.get_data(as_text=True))\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+                "expected": "200 {\\\"hello\\\": \\\"world\\\"}",
+                "success_contains": [
+                  "200",
+                  "{\\\"hello\\\": \\\"world\\\"}"
+                ]
+              }
+            ],
+            "story": "Demonstrate Microdot's basic routing using a WSGI test client",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": false,
+          "error": "Latest observed failure:\nRoot-cause evidence from captured output:\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'Microdot' object is not callable\nFinal error:\nzeug/test.py\", line 1120, in open\r\n    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)\r\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 992, in run_wsgi_app\r\n    rv = run_wsgi_app(self.application, environ, buffered=buffered)\r\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/output/venv/lib/python3.11/site-packages/werkzeug/test.py\", line 1268, in run_wsgi_app\r\n    app_rv = app(environ, start_response)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nTypeError: 'Microdot' object is not callable\r\n\n\nEarlier observed failures:\nAttempt 1: Root-cause evidence from captured output:\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'Microdot' object is not callable\nFina\nAttempt 2: Root-cause evidence from captured output:\n^^^^^^^^^^^^^^^",
+          "failure_category": "unclear",
+          "duration_seconds": 192.0872785419997
+        }
+      ],
+      "fingerprint": "e7c5975e95bef32fa0c75d0f124eca428bf60f88caf77b251673e4201f14fd72",
+      "artifact_success": false,
+      "functional_review": null,
+      "pipeline_functional_success": false,
+      "manual_review_pending": false
+    },
+    {
+      "repo": "google/python-fire",
+      "split": "held-out",
+      "cohort": "fresh-held-out",
+      "protocol": "functional-execution-v2",
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/151b2c82a2eb4e27",
+      "source": "https://github.com/google/python-fire",
+      "sha": "716bbc23d7eca949fdb682172283c8d18f742cb6",
+      "checked_out_sha": "716bbc23d7eca949fdb682172283c8d18f742cb6",
+      "success": true,
+      "attempts": 1,
+      "failure_category": null,
+      "duration_seconds": 221.277,
+      "grounding": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "errors": [],
+            "verifier": {
+              "supported": [
+                true,
+                true,
+                true
+              ],
+              "reasons": [
+                "The text 'Hello World!' appears exactly in the evidence line L0001 with kind 'output', matching the caption content and line_id.",
+                "The text 'Hello World!' appears exactly in the evidence line L0001 with kind 'output', matching the caption content and line_id.",
+                "The text 'Hello World!' appears exactly in the evidence line L0001 with kind 'output', matching the caption content and line_id."
+              ]
+            },
+            "captions": [
+              {
+                "text": "Hello World!",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "Hello World!"
+              },
+              {
+                "text": "Hello World!",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "Hello World!"
+              },
+              {
+                "text": "Hello World!",
+                "line_ids": [
+                  "L0001"
+                ],
+                "quote": "Hello World!"
+              }
+            ]
+          }
+        ],
+        "proposed": 3,
+        "supported": 3,
+        "pass_rate": 1.0,
+        "final_pass_rate": 1.0
+      },
+      "artifacts": {
+        "video": "/Volumes/Untitled/repo2demo/product/benchmark/google__python-fire/demo.mp4",
+        "social": "/Volumes/Untitled/repo2demo/product/benchmark/google__python-fire/social.mp4",
+        "gif": "/Volumes/Untitled/repo2demo/product/benchmark/google__python-fire/demo.gif",
+        "gif_start_seconds": 3,
+        "gif_excerpt_seconds": 10,
+        "fps": 12,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "speed": 1.0
+      },
+      "name": "python-fire",
+      "configuration": {
+        "backend": "local",
+        "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+        "backend_identity": {
+          "backend": "local",
+          "model": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+          "files": [
+            [
+              "._chat_template.jinja",
+              4096,
+              1797248433150000000
+            ],
+            [
+              "._config.json",
+              4096,
+              1797248433220000000
+            ],
+            [
+              "._model.safetensors",
+              4096,
+              1797248433230000000
+            ],
+            [
+              "._model.safetensors.index.json",
+              4096,
+              1797248433580000000
+            ],
+            [
+              "._preprocessor_config.json",
+              4096,
+              1797248433700000000
+            ],
+            [
+              "._processor_config.json",
+              4096,
+              1797248433870000000
+            ],
+            [
+              "._repo2demo-provenance.json",
+              4096,
+              1797249547440000000
+            ],
+            [
+              "._tokenizer.json",
+              4096,
+              1797248433950000000
+            ],
+            [
+              "._tokenizer_config.json",
+              4096,
+              1797248435920000000
+            ],
+            [
+              "._video_preprocessor_config.json",
+              4096,
+              1797248436180000000
+            ],
+            [
+              "._vocab.json",
+              4096,
+              1797248436540000000
+            ],
+            [
+              "chat_template.jinja",
+              7756,
+              1797248433200000000
+            ],
+            [
+              "config.json",
+              3366,
+              1797248433310000000
+            ],
+            [
+              "model.safetensors",
+              3034300695,
+              1797249546900000000
+            ],
+            [
+              "model.safetensors.index.json",
+              101944,
+              1797248433640000000
+            ],
+            [
+              "preprocessor_config.json",
+              390,
+              1797248433780000000
+            ],
+            [
+              "processor_config.json",
+              1300,
+              1797248433930000000
+            ],
+            [
+              "repo2demo-provenance.json",
+              136,
+              1797249547440000000
+            ],
+            [
+              "tokenizer.json",
+              19989343,
+              1797248435630000000
+            ],
+            [
+              "tokenizer_config.json",
+              1139,
+              1797248436020000000
+            ],
+            [
+              "video_preprocessor_config.json",
+              385,
+              1797248436340000000
+            ],
+            [
+              "vocab.json",
+              6722759,
+              1797249385050000000
+            ]
+          ]
+        },
+        "timeout": 600,
+        "keep_model_warm": true,
+        "local_decoding": "Outlines JSON schema"
+      },
+      "functional_check": {
+        "functional": true,
+        "evidence_ids": [
+          "L0001"
+        ],
+        "reason": "The output 'Hello World!' demonstrates that `fire.Fire` successfully invoked the `hello` function with the default argument, executed the f-string formatting, and returned the string, confirming the library's ability to call user-defined functions and handle return values.",
+        "deterministic_errors": [],
+        "reviewer": "separate local-model skeptic; not an independent human"
+      },
+      "video_sha256": "fb2d7558498924d3489bdacb03a40dd95a8df2e8e3bc367db7026806d5761799",
+      "expected_checks": {
+        "all_matched": true,
+        "checks": [
+          {
+            "command": 0,
+            "predicted": [
+              "Hello World!"
+            ],
+            "missing": [],
+            "matched": true
+          }
+        ],
+        "policy": "Predictions are advisory; recorded output is authoritative. Functional benchmark success requires a separate frame review."
+      },
+      "installed_commands": [
+        "/usr/local/bin/python -m venv --without-pip --system-site-packages /output/venv",
+        "/usr/local/bin/python -I -c 'import os\nfrom pathlib import Path\ndirectory=Path('\"'\"'/output/venv/bin'\"'\"')\nscript='\"'\"'#!/bin/sh\\nexec /output/venv/bin/python -m pip \"$@\"\\n'\"'\"'\nfor name in ('\"'\"'pip'\"'\"','\"'\"'pip3'\"'\"','\"'\"'pip3.11'\"'\"'):\n    descriptor=os.open(directory/name,os.O_WRONLY|os.O_CREAT|os.O_EXCL|getattr(os,'\"'\"'O_NOFOLLOW'\"'\"',0),0o755)\n    with os.fdopen(descriptor,'\"'\"'w'\"'\"',encoding='\"'\"'utf-8'\"'\"') as output:\n        output.write(script)\n'",
+        "pip install -e .",
+        "pip install termcolor"
+      ],
+      "source_provenance": [
+        {
+          "kind": "command",
+          "t": 7.208996976260096e-06,
+          "index": 0,
+          "data": "$ python -I -c 'from pathlib import Path\r\nfrom urllib.parse import urlparse, unquote\r\nimport importlib.metadata as metadata\r\nimport json\r\nroot = Path('\"'\"'/output/repo'\"'\"')\r\norigins = []\r\nfor distribution in metadata.distributions():\r\n    try:\r\n        direct = json.loads(distribution.read_text('\"'\"'direct_url.json'\"'\"') or '\"'\"'{}'\"'\"').get('\"'\"'url'\"'\"', '\"'\"''\"'\"')\r\n        if direct:\r\n            parsed = urlparse(direct)\r\n            if parsed.scheme != '\"'\"'file'\"'\"' or parsed.netloc not in ('\"'\"''\"'\"', '\"'\"'localhost'\"'\"'):\r\n                continue\r\n            location = Path(unquote(parsed.path)).resolve()\r\n        else:\r\n            location = Path(distribution.locate_file('\"'\"''\"'\"')).resolve()\r\n        if location.is_relative_to(root):\r\n            origins.append(location.as_uri())\r\n    except (ValueError, TypeError, OSError):\r\n        continue\r\nassert origins, '\"'\"'No installed distribution originates from cloned source'\"'\"'\r\nprint('\"'\"'SOURCE_ORIGIN='\"'\"' + '\"'\"','\"'\"'.join(sorted(set(origins))))\r\n'\r\n"
+        },
+        {
+          "kind": "output",
+          "t": 0.18894958399687312,
+          "index": 0,
+          "data": "SOURCE_ORIGIN=file:///output/repo\r\n"
+        },
+        {
+          "kind": "exit",
+          "t": 0.19464537499879953,
+          "index": 0,
+          "code": 0,
+          "data": ""
+        }
+      ],
+      "plan": {
+        "project_type": "Python library",
+        "install": [
+          "pip install -e .",
+          "pip install termcolor"
+        ],
+        "demos": [
+          {
+            "python": null,
+            "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"import fire\\n\\ndef hello(name='\"'\"'World'\"'\"'):\\n  return f'\"'\"'Hello {name}!'\"'\"'\\n\\nif __name__ == '\"'\"'__main__'\"'\"':\\n  fire.Fire(hello)\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+            "expected": "Hello World!",
+            "success_contains": [
+              "Hello World!"
+            ]
+          }
+        ],
+        "story": "Demonstrate Python Fire generating a CLI from a simple function",
+        "files": {},
+        "server": null,
+        "port": 8000,
+        "path": "/",
+        "interactions": [],
+        "requires_credentials": false,
+        "requires_gpu": false,
+        "requires_input_data": false,
+        "dockerfile": null
+      },
+      "attempt_log": [
+        {
+          "attempt": 1,
+          "stage": "run",
+          "plan": {
+            "project_type": "Python library",
+            "install": [
+              "pip install -e .",
+              "pip install termcolor"
+            ],
+            "demos": [
+              {
+                "python": null,
+                "command": "python -c 'import ast,sys\n_r2d_scope={'\"'\"'__name__'\"'\"':'\"'\"'__main__'\"'\"','\"'\"'_repo2demo_display'\"'\"':sys.displayhook}\n_r2d_source=\"import fire\\n\\ndef hello(name='\"'\"'World'\"'\"'):\\n  return f'\"'\"'Hello {name}!'\"'\"'\\n\\nif __name__ == '\"'\"'__main__'\"'\"':\\n  fire.Fire(hello)\"\n_r2d_tree=ast.parse(_r2d_source)\nfor _r2d_index,_r2d_node in enumerate(_r2d_tree.body):\n if isinstance(_r2d_node,ast.Expr) and not (_r2d_index==0 and isinstance(_r2d_node.value,ast.Constant) and isinstance(_r2d_node.value.value,str)):\n  _r2d_tree.body[_r2d_index]=ast.copy_location(ast.Expr(ast.Call(ast.Name('\"'\"'_repo2demo_display'\"'\"',ast.Load()),[_r2d_node.value],[])),_r2d_node)\nexec(compile(ast.fix_missing_locations(_r2d_tree),'\"'\"'<repo2demo-snippet>'\"'\"','\"'\"'exec'\"'\"'),_r2d_scope)'",
+                "expected": "Hello World!",
+                "success_contains": [
+                  "Hello World!"
+                ]
+              }
+            ],
+            "story": "Demonstrate Python Fire generating a CLI from a simple function",
+            "files": {},
+            "server": null,
+            "port": 8000,
+            "path": "/",
+            "interactions": [],
+            "requires_credentials": false,
+            "requires_gpu": false,
+            "requires_input_data": false,
+            "dockerfile": null
+          },
+          "success": true,
+          "duration_seconds": 191.92732466699817
+        }
+      ],
+      "fingerprint": "210214c98df430f1bf443e293e289f7fda80f03520f41885aa58bdc2a2403433",
+      "artifact_success": true,
+      "functional_review": {
+        "protocol": "functional-execution-v2",
+        "repo": "https://github.com/google/python-fire",
+        "sha": "716bbc23d7eca949fdb682172283c8d18f742cb6",
+        "video_sha256": "fb2d7558498924d3489bdacb03a40dd95a8df2e8e3bc367db7026806d5761799",
+        "frames": [
+          3.959622376001062,
+          6.768031833998975
+        ],
+        "sheet": "/private/tmp/repo2demo-review-google__python-fire-fb2d75584989.png",
+        "reviewer": "agent review_execution",
+        "human_review": false,
+        "fixture": false,
+        "evidence_ids": [
+          "L0001"
+        ],
+        "functional_success": true,
+        "reason": "Actual decoded frames show fire.Fire(hello) invoking a callback using its default name='World' and displaying the returned Hello World! string. Source and returned output are visible together. Execution exits 0, the target is installed editable from the pinned clone, and SOURCE_ORIGIN=file:///output/repo is recorded. Three captions exactly cite L0001. This verifies no-argument callback dispatch and return-value display only; it does not demonstrate argument parsing or broader CLI behavior.",
+        "quality_observations": [
+          "Readable source shows the actual Fire call rather than a direct callback invocation.",
+          "The three captions repeat the same greeting."
+        ],
+        "cohort": "fresh-held-out",
+        "freeze_commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d"
+      },
+      "pipeline_functional_success": true,
+      "manual_review_pending": false
     }
   ],
   "excluded_records": [],
-  "heldout_freeze": null
+  "heldout_freeze": {
+    "commit": "ee1a442ac8fa410013a2e2abea2323d21b90450d",
+    "status": "",
+    "protocol": "functional-execution-v2",
+    "code": {
+      "sha256": "d06d3b16b752b3d3cd75a718b1736ebe12eee5527b30257bfe457c150235c92d",
+      "files": {
+        "env/macos-runtime.lock": "3c47d81cf9aa728680ca2a7381caae07e6b43d551c1777395326a3ef7cc36b36",
+        "env/runtime-constraints.txt": "f56f78e263a1b9a94fbe3332196a672d54f1b4133ff1bfa86758b463bb306ee9",
+        "pyproject.toml": "f336643013836bf6a17cbec4e73f0c87e4384ce212aca7b1eed6b9e459f21f50",
+        "src/repo2demo/__init__.py": "5cc6daa9dca0f5406f2510763393b853012f4f924100c4b79cd4d7a749c4470e",
+        "src/repo2demo/api_outline.py": "e568c151a1cf0c3516600385843fcaed273732e87c966e2c47607e196d034477",
+        "src/repo2demo/cli.py": "668168688f74e8522ea954ca5d3c7e0b9c63b37c175512d2e735e8ea52ed5b24",
+        "src/repo2demo/commands.py": "65bfd5dd4ddd2b8b88262c46e2566d5b100997e9806c5534ae1d9c849c4efa92",
+        "src/repo2demo/compose.py": "ff0568515a54d5a326dd310bd64be6fa9b5ec3e413347d303910ed4a9fdc48da",
+        "src/repo2demo/diagnostics.py": "68d73d34e7ef23dfd9d697bfbfaa7b547f49d3db03ed365744cb8431ddf7b203",
+        "src/repo2demo/doctor.py": "1cd15d64f6cce263002b88d9b5116e08b9e62b3bfa1b84096b44f830fb8519c0",
+        "src/repo2demo/evaluate.py": "88e53fc6e445e6afdee0d70bbcc3891849a439d06419d8aec4979b85b7a18d4f",
+        "src/repo2demo/execute.py": "873292b61fe8647a89635a8f4b86bf146c9a3f857e7f2b8867000f41f9f8130a",
+        "src/repo2demo/functionality.py": "9ad2a7ddfbf4a63fde2aca89d6c00b9f4f6f1a878ef7f17f695f5d330104ed85",
+        "src/repo2demo/ingest.py": "0842b1a368ebfd6308c9acf14709433d58e530068530289eb7122bbd8c579750",
+        "src/repo2demo/llm.py": "d3e2b28fb68292094316516563e343e5a66481d5b6481ada7f359a53e1f09139",
+        "src/repo2demo/llm_worker.py": "741128fac6d2eda4a1be8cfbec35a099579721b41c75f23829814bef0ed83b8f",
+        "src/repo2demo/models.py": "271f2bc022a92009745b5a02ac84b5385fc8950f3ba99c13161825769ceddf4d",
+        "src/repo2demo/narrate.py": "5a68debb1235565790cb3b790ec9c6d11fe9f18d47b6ec6e8bcb0e854fbee02c",
+        "src/repo2demo/pipeline.py": "cc06d22053b020cd5ce5226936157196b8566ad458bcb6511659ed903539d002",
+        "src/repo2demo/plan.py": "febfa1fb458e53850ae25917f0ba14a7690d4af1ceed608eef7b9d474d7fc133",
+        "src/repo2demo/prompts/functionality.txt": "3e1b11ee6d34808e36937fb24df662119db0cbb9ddc999d4555bb89e2fc8c83e",
+        "src/repo2demo/prompts/narrate.txt": "d2da5fb53023f32523a0927e513b32be1845a45cfab9d564c3f9d5840d9eb1d3",
+        "src/repo2demo/prompts/plan.txt": "a6bf088a1668b48374bc696ec89bf506845f2cdfbd3ba01d4a8de1a17816caf9",
+        "src/repo2demo/prompts/verify.txt": "46d51d9436ce4639ff51a4e19e21204a19564a5213d3e8e673034735e8797e39",
+        "src/repo2demo/record.py": "3fdabc1a479b3c487e8d0b7772d3b0718c6eb94b4769616898490649659a330d",
+        "src/repo2demo/repair.py": "521ffb970a2638f917dc12cad3e118baee020ee6ae2c42408aeca8c3fe295440",
+        "src/repo2demo/runtime/browser.Dockerfile": "d2cc2342b16dd6bf6317ef0766b6b37d14b84963c541b3adfb6a3b257c2279fa",
+        "src/repo2demo/runtime/python.Dockerfile": "6ccedd71c53dd19c6d6a9d74b0f7a2a6257c7eb0d85077dc749a2759ff9944bf",
+        "src/repo2demo/security.py": "aa030522f6af53627bdedbb27d3ca594752a236b578a1714b0d8d5a891ca0c93",
+        "src/repo2demo/structured.py": "ee332f8b317c65ad294015ee56d28b50ebf33dff620d764863e5bd41d49c84f6"
+      }
+    },
+    "model": {
+      "backend": "local",
+      "path": "/Volumes/Untitled/repo2demo/models/qwen3.5-4b",
+      "provenance": {
+        "model": "mlx-community/Qwen3.5-4B-MLX-4bit",
+        "revision": "32f3e8ecf65426fc3306969496342d504bfa13f3",
+        "license": "Apache-2.0"
+      },
+      "metadata_sha256": {
+        "._chat_template.jinja": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._model.safetensors.index.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._preprocessor_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._processor_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._repo2demo-provenance.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._tokenizer.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._tokenizer_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._video_preprocessor_config.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "._vocab.json": "001a8c6ee71c1435aa986f40ed945f7b39f9eaa7147f885e7f40f13060c78f8e",
+        "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+        "config.json": "f3efc81b2ea8d96a45301037d3ccccbcccdef44a961845c87f286aaddbc6eaaa",
+        "model.safetensors.index.json": "52e534c41f7b97708329c85f762e5882bf48bd5955a422c6ae74eba321e6048a",
+        "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+        "repo2demo-provenance.json": "c47cf348ac214b535c1731744aef2a80491e3452af1359d7bad81b92a7f5b0c6",
+        "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+        "tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182",
+        "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+        "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+      },
+      "weight_files": [
+        {
+          "name": "._model.safetensors",
+          "bytes": 4096,
+          "mtime_ns": 1797248433230000000
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 3034300695,
+          "mtime_ns": 1797249546900000000
+        }
+      ]
+    },
+    "runtime": {
+      "python": "3.11.3",
+      "host": "macOS-26.5.2-arm64-arm-64bit",
+      "packages": {
+        "pydantic": "2.10.4",
+        "PyYAML": "6.0.3",
+        "Pillow": "11.3.0",
+        "imageio-ffmpeg": "0.6.0",
+        "pyte": "0.8.2",
+        "mlx": "0.32.5",
+        "mlx-lm": "0.31.3",
+        "outlines": "1.3.3",
+        "transformers": "5.27.1"
+      },
+      "images": {
+        "repo2demo-python:0.2": "sha256:60ff6c0c88d4dcd77eee85a51effa59e6a2282a7ec91eeec963bc4ec39258598",
+        "repo2demo-tools:0.2": "sha256:106e3c89d8aaf2a9c24fc1ac41ac7e2b8c414c285847408bcadfb0d436c2da47"
+      },
+      "disk_guard": "data",
+      "keep_model_warm": true
+    },
+    "manifests": {
+      "product-regression.json": "e95010616330381a26bdbc870e443158b3579f8d63479597dcd238c0770c951d",
+      "product-heldout.json": "858c11efdcc2a1e2eb5c35567963ecd41fd4b09f1afeef67e310d4db485b3119"
+    },
+    "policy": "No implementation, prompt, model, runtime or selected-case changes after this freeze. Existing outcomes are never force-overwritten."
+  }
 }

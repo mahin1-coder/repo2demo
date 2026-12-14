@@ -9,14 +9,14 @@ Regression rows retain the latest reviewed outcomes across recorded tuning revis
 | Cohort | Completed / selected | Videos produced | Reviewed successes | Rate (completed) | Awaiting review | Final |
 |---|---:|---:|---:|---:|---:|---|
 | Regression (previously observed) | 20 / 20 | 11 | 11 | 55.0% | 0 | True |
-| Fresh held-out | 0 / 5 | 0 | 0 | not measured | 0 | False |
+| Fresh held-out | 5 / 5 | 4 | 4 | 80.0% | 0 | True |
 
 ### Failure breakdown
 
 | Cohort | Failures |
 |---|---|
 | Regression (previously observed) | unclear: 5; timeout: 3; caption grounding rejected: 1 |
-| Fresh held-out | not measured |
+| Fresh held-out | unclear: 1 |
 
 ### Per-repository outcomes
 
@@ -42,6 +42,11 @@ Regression rows retain the latest reviewed outcomes across recorded tuning revis
 | lepture/mistune | Regression (previously observed) | True | pass | True | 1 | 270.6 | — | 100.0% |
 | fastapi/fastapi | Regression (previously observed) | False | pass | False | 1 | 379.9 | caption grounding rejected | not measured |
 | gradio-app/gradio | Regression (previously observed) | False | not reached / missing | False | 2 | 600.7 | timeout | not measured |
+| pallets/itsdangerous | Fresh held-out | True | pass | True | 1 | 292.1 | — | 100.0% |
+| mahmoud/boltons | Fresh held-out | True | pass | True | 1 | 203.7 | — | 100.0% |
+| pygments/pygments | Fresh held-out | True | pass | True | 1 | 387.3 | — | 100.0% |
+| miguelgrinberg/microdot | Fresh held-out | False | not reached / missing | False | 3 | 545.0 | unclear | not measured |
+| google/python-fire | Fresh held-out | True | pass | True | 1 | 221.3 | — | 100.0% |
 
 ## Protocol and provenance
 
