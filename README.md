@@ -57,7 +57,7 @@ Setup prepares packaged, trusted runtime images and the pinned ungated model out
 **3. Make a demo**
 
 ```sh
-repo2demo https://github.com/pallets/click
+repo2demo https://github.com/python-humanize/humanize
 ```
 
 The CLI prints artifact/evidence paths or exits nonzero with a failure category and next step.
@@ -149,7 +149,7 @@ Optional providers require an existing `OPENAI_API_KEY` or `ANTHROPIC_API_KEY` i
 ```sh
 repo2demo setup --backend openai
 repo2demo doctor --backend openai
-repo2demo https://github.com/pallets/click --backend openai
+repo2demo https://github.com/python-humanize/humanize --backend openai
 ```
 
 `--backend anthropic` selects Anthropic. `OPENAI_BASE_URL` / `ANTHROPIC_BASE_URL` select endpoints; `REPO2DEMO_API_MODEL` selects the API model. Adapters are unit-tested, not exercised by the local evaluation. Keys stay outside containers.
