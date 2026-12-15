@@ -67,5 +67,75 @@
       "reviewed_success": false,
       "display_status": "Skipped: optional source unavailable"
     }
+  ],
+  "maintainer_selected_examples": [
+    {
+      "project": "repo2demo",
+      "source_sha": "917b8e6829db973a832ca633d3f1bfd1595800be",
+      "source_tree_sha256": "99b49d3e1242a0945be74a7ebb499db9cc100c19f1dcd99bdcc20f4e8ccdf3e8",
+      "selection": "maintainer-selected",
+      "benchmark_eligible": false,
+      "original_automatic_success": false,
+      "example_passed": true,
+      "observed_output": [
+        "CLI",
+        "[REDACTED]",
+        "GPU-required plan refused"
+      ],
+      "preview": "assets/repo2demo-core.gif",
+      "media_sha256": {
+        "video": "a6266a160c09f4fb7874a2de0442266978c1baf67b361aa496800c1d141c597a",
+        "social": "6db112ac00732d8687181184fa8c85dbb42f829ebedb6eadf825311135f58919",
+        "gif": "ea11b48073042fd0dac661251cc10a66468115a93d19657e43dcdcb13ff7433e"
+      },
+      "media_fully_decoded": {
+        "video": true,
+        "social": true,
+        "gif": true
+      },
+      "review": {
+        "reviewer": "Codex test_product agent; not an independent human",
+        "video_sha256": "a6266a160c09f4fb7874a2de0442266978c1baf67b361aa496800c1d141c597a",
+        "frame_sha256": "8341793ad4a84cf4ff6bd8b348871f7fd6a1dc5a1fee0a7d6ab5774c108d965b",
+        "frame_seconds": 5.069005958997877,
+        "reason": "The reviewed decoded frame clearly shows the actual bundled core example command and its recorded CLI, redaction and GPU-refusal outputs, with a visible maintainer-selected label. Scope is core API behavior only."
+      }
+    },
+    {
+      "project": "PlaybookVision",
+      "source_sha": "79892c1a4877d4ac2b7ef9a9069e209c523fc114",
+      "source_tree_sha256": "89ad40808085f09c38c9c394a87dafccb97c12c6c02b34fcd3df30eb673d8945",
+      "selection": "maintainer-selected",
+      "benchmark_eligible": false,
+      "original_automatic_success": false,
+      "example_passed": true,
+      "observed_output": [
+        "MAINTAINER-SELECTED: illustrative geometry, no footage, detector or tracking.",
+        "CONVENTION: origin near_left; +x near_right; +y far_left; scale 0.1 feet/pixel.",
+        "COURT_LANDMARKS=27",
+        "ILLUSTRATIVE_INPUT_PIXELS=[[0.0, 0.0], [470.0, 250.0], [940.0, 500.0]]",
+        "ILLUSTRATIVE_PROJECTED_FEET=[[0.0, 0.0], [47.0, 25.0], [94.0, 50.0]]",
+        "ILLUSTRATIVE_ROUNDTRIP_PIXELS=[[0.0, 0.0], [470.0, 250.0], [940.0, 500.0]]",
+        "KNOWN_LABEL_REPROJECTION_ERROR_FEET=0.0"
+      ],
+      "preview": "assets/playbookvision-projection.gif",
+      "media_sha256": {
+        "video": "3ca3ca1401badcde08ea58691e7e55cf9777cd1a0568254784f5db02f9e1419d",
+        "social": "3aa570ff81cfa7475abad2980bdd3368093da9f94e2b4e90441fb6724445f659",
+        "gif": "5df0dd34ceb436c38532608a3cda82dd3a79defb441034e39e67ab15d5889998"
+      },
+      "media_fully_decoded": {
+        "video": true,
+        "social": true,
+        "gif": true
+      },
+      "review": {
+        "reviewer": "Codex test_product agent; not an independent human",
+        "video_sha256": "3ca3ca1401badcde08ea58691e7e55cf9777cd1a0568254784f5db02f9e1419d",
+        "frame_sha256": "aaf4d6852d6d3ea68baedef15132d6b4bbe53694affab27ec61bb3c9c6a49049",
+        "frame_seconds": 13.409607588000654,
+        "reason": "The reviewed decoded frame visibly shows actual court source calls, the explicit near_left/+x near_right/+y far_left 0.1 feet/pixel convention,27 landmarks, labeled input pixels, projected court coordinates, inverse roundtrip and zero known-label error. Both title and output label this as maintainer-selected illustrative geometry with no footage, detector or tracking claim."
+      }
+    }
   ]
 }
