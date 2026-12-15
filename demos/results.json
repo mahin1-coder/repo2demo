@@ -1,39 +1,71 @@
-[
-  {
-    "source": "/Users/m.mahin/Developer/repo2demo",
-    "sha": "ee7fe4db99faeaabc8b4b007c88ba304c393666f",
-    "protocol": "observed-execution-v1",
-    "success": false,
-    "attempts": 3,
-    "duration_seconds": 254.146,
-    "failure_category": "unclear",
-    "artifacts": {},
-    "evidence_dir": "/Volumes/Untitled/repo2demo/runs/af2f1843e04d2bfe",
-    "failure_diagnostic": "/Volumes/Untitled/repo2demo/dogfood/repo2demo/failure/demo.mp4",
-    "accuracy_review": {
-      "reviewer": "Codex agent; not independent human",
-      "sample_seconds": [
-        6.0
-      ],
-      "video_sha256": "2c82ab8a4ad5160bdb51a377061c63894c61e58daa7ed1e0e2c3bc58fcc066b3",
-      "judgment": "Faithful failure diagnostic: REJECTED DOGFOOD ATTEMPT title, actual NameError for unquoted CLI, matching observed error caption. Not a functional demo."
+{
+  "protocol": "functional-execution-v2",
+  "outside_public_benchmark": true,
+  "engine_commit": "917b8e6829db973a832ca633d3f1bfd1595800be",
+  "run_id": "917b8e6829db-1797308479441304000",
+  "actual_results_path": "/Volumes/Untitled/repo2demo/product/dogfood/runs/917b8e6829db-1797308479441304000/results.json",
+  "manual_reviews_path": "/Volumes/Untitled/repo2demo/product/dogfood/runs/917b8e6829db-1797308479441304000/manual-reviews.json",
+  "baseline_archive": "eval/dogfood-history/6c1e7aee039b95ab",
+  "results": [
+    {
+      "source": "/Users/m.mahin/Developer/repo2demo",
+      "sha": "917b8e6829db973a832ca633d3f1bfd1595800be",
+      "checked_out_sha": "917b8e6829db973a832ca633d3f1bfd1595800be",
+      "success": false,
+      "attempts": 1,
+      "duration_seconds": 306.241,
+      "failure_category": "infrastructure unavailable",
+      "error": "$ repo2demo doctor\r\nSetup needs attention.\r\n[PASS] python: 3.11.14\r\n[PASS] host: Linux / aarch64\r\n[FAIL] git: Git was not found.\r\n  Fix: Install Git and make it available on PATH.\r\n[PASS] data_directory: /output/home/.local/share/repo2demo appears writable; no files were created.\r\n[PASS] disk_reserve: 206.4 GB free on /; 8 GB required.\r\n[FAIL] docker_cli: Docker CLI was not found.\r\n  Fix: Install Docker CLI and start a compatible Docker engine.\r\n[SKIPPED] docker_engine: Install Docker CLI before checking its engine.\r\n[SKIPPED] sandbox_image: Start Docker before checking this image.\r\n[SKIPPED] browser_image: Start Docker before checking this image.\r\n[PASS] ffmpeg: ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers\r\n[FAIL] local_platform: The local MLX backend requires Apple Silicon macOS.\r\n  Fix: Use an Apple Silicon Mac, or select an optional API backend with an existing API key.\r\n[FAIL] local_runtime: Missing local packages: mlx, mlx_lm, outlines\r\n  Fix: python -m pip install -c env/runtime-constraints.txt -e '.[local]'\r\n[FAIL] local_model: Model files are missing or incomplete at /output/home/.local/share/repo2demo/models/qwen3.5-4b\r\n  Fix: Run repo2demo setup, or point REPO2DEMO_MODEL to an installed MLX model.\r\n\r\nHost prerequisites only. Repository installation, functionality and caption grounding are checked during each run. No files were created, model loaded, API request sent, or image pulled.\r\n",
+      "artifacts": {},
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/c33c1df31167bd8a",
+      "functional_check": null,
+      "name": "repo2demo",
+      "pipeline_success": false,
+      "timeout_seconds": 600,
+      "result_path": "/Volumes/Untitled/repo2demo/product/dogfood/runs/917b8e6829db-1797308479441304000/repo2demo/result.json",
+      "status": "Failed: infrastructure unavailable",
+      "note": "Original failure and automatic attempts are retained. Missing assets are not replaced with simulated output.",
+      "artifact_directory": "/Volumes/Untitled/repo2demo/product/dogfood/runs/917b8e6829db-1797308479441304000/repo2demo",
+      "manual_review": null,
+      "reviewed_success": false,
+      "display_status": "Failed: infrastructure unavailable",
+      "actual_failure_category": "infrastructure unavailable",
+      "actual_error": "$ repo2demo doctor\r\nSetup needs attention.\r\n[PASS] python: 3.11.14\r\n[PASS] host: Linux / aarch64\r\n[FAIL] git: Git was not found.\r\n  Fix: Install Git and make it available on PATH.\r\n[PASS] data_directory: /output/home/.local/share/repo2demo appears writable; no files were created.\r\n[PASS] disk_reserve: 206.4 GB free on /; 8 GB required.\r\n[FAIL] docker_cli: Docker CLI was not found.\r\n  Fix: Install Docker CLI and start a compatible Docker engine.\r\n[SKIPPED] docker_engine: Install Docker CLI before checking its engine.\r\n[SKIPPED] sandbox_image: Start Docker before checking this image.\r\n[SKIPPED] browser_image: Start Docker before checking this image.\r\n[PASS] ffmpeg: ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers\r\n[FAIL] local_platform: The local MLX backend requires Apple Silicon macOS.\r\n  Fix: Use an Apple Silicon Mac, or select an optional API backend with an existing API key.\r\n[FAIL] local_runtime: Missing local packages: mlx, mlx_lm, outlines\r\n  Fix: python -m pip install -c env/runtime-constraints.txt -e '.[local]'\r\n[FAIL] local_model: Model files are missing or incomplete at /output/home/.local/share/repo2demo/models/qwen3.5-4b\r\n  Fix: Run repo2demo setup, or point REPO2DEMO_MODEL to an installed MLX model.\r\n\r\nHost prerequisites only. Repository installation, functionality and caption grounding are checked during each run. No files were created, model loaded, API request sent, or image pulled.\r\n"
+    },
+    {
+      "source": "/Users/m.mahin/Developer/PlaybookVision",
+      "sha": "79892c1a4877d4ac2b7ef9a9069e209c523fc114",
+      "checked_out_sha": "79892c1a4877d4ac2b7ef9a9069e209c523fc114",
+      "success": false,
+      "attempts": 3,
+      "duration_seconds": 710.481,
+      "failure_category": "unclear",
+      "error": "1 validation error for Plan\n  Value error, files accepts text helpers, not placeholder media or model bytes; generate real binary fixtures inside the sandbox or select a data-free operation [type=value_error, input_value={'project_type': 'CLI', '...rue, 'dockerfile': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/value_error",
+      "artifacts": {},
+      "evidence_dir": "/Volumes/Untitled/repo2demo/runs/6306ab636d0ec14c",
+      "functional_check": null,
+      "name": "PlaybookVision",
+      "pipeline_success": false,
+      "timeout_seconds": 1200,
+      "result_path": "/Volumes/Untitled/repo2demo/product/dogfood/runs/917b8e6829db-1797308479441304000/PlaybookVision/result.json",
+      "status": "Failed: unclear",
+      "note": "Original failure and automatic attempts are retained. Missing assets are not replaced with simulated output.",
+      "artifact_directory": "/Volumes/Untitled/repo2demo/product/dogfood/runs/917b8e6829db-1797308479441304000/PlaybookVision",
+      "manual_review": null,
+      "reviewed_success": false,
+      "display_status": "Failed: unclear",
+      "actual_failure_category": "unclear",
+      "actual_error": "1 validation error for Plan\n  Value error, files accepts text helpers, not placeholder media or model bytes; generate real binary fixtures inside the sandbox or select a data-free operation [type=value_error, input_value={'project_type': 'CLI', '...rue, 'dockerfile': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/value_error"
+    },
+    {
+      "name": "laptop-llm-speedrun",
+      "source": "/Users/m.mahin/Developer/laptop-llm-speedrun",
+      "status": "skipped",
+      "success": false,
+      "failure_category": null,
+      "reason": "Optional source directory does not exist",
+      "reviewed_success": false,
+      "display_status": "Skipped: optional source unavailable"
     }
-  },
-  {
-    "source": "/Users/m.mahin/Developer/PlaybookVision",
-    "sha": "79892c1a4877d4ac2b7ef9a9069e209c523fc114",
-    "protocol": "observed-execution-v1",
-    "success": false,
-    "attempts": 3,
-    "duration_seconds": 281.027,
-    "failure_category": "unclear",
-    "artifacts": {},
-    "evidence_dir": "/Volumes/Untitled/repo2demo/runs/1bdd818c3aa6b6fa",
-    "observed_install_error": "Dependency build installation reported OSError ENOSPC within the resource-limited sandbox. Temporary filesystem is bounded to 128 MiB; external data capacity was not exhausted."
-  },
-  {
-    "source": "/Users/m.mahin/Developer/laptop-llm-speedrun",
-    "status": "skipped",
-    "reason": "Optional source directory does not exist"
-  }
-]
+  ]
+}

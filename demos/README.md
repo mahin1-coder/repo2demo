@@ -1,15 +1,11 @@
-# Local dogfood artifacts
+# Local project runs
 
-Each existing authorized local source was processed with the same planner, offline execution and bounded sandbox. These runs are outside the 20-repository benchmark. Large artifacts and evidence stay on the external drive; this local directory links to those outputs. Links are excluded from Git.
+repo2demo ran against its own checkout and PlaybookVision with the pinned local model and the same Docker sandbox used for public repositories. These runs sit outside the 25-repository evaluation.
 
-| Source | Outcome | Attempts | Seconds |
-|---|---|---:|---:|
-| repo2demo | unclear | 3 | 254.146 |
-| PlaybookVision | unclear | 3 | 281.027 |
-| laptop-llm-speedrun | Optional source directory does not exist | — | — |
+| Automatic run | Source commit | Outcome | Attempts | Elapsed |
+|---|---|---|---:|---:|
+| repo2demo | `917b8e6829db` | Infrastructure unavailable | 1 | 306 s |
+| PlaybookVision | `79892c1a4877` | Plan validation failed (category `unclear`) | 3 | 710 s |
+| laptop-llm-speedrun | — | Optional local checkout absent | — | — |
 
-The self-demo exercises library components when supported; it does not recursively run Docker inside Docker. Any failed local run remains a failure with its original attempt evidence.
-
-Where actual failed run events are available, `failure/demo.mp4` preserves that failure with a REJECTED DOGFOOD ATTEMPT title. These diagnostics never count as functional successes. Install-only failures may have logs without a video.
-
-The automatic self-demo failed with NameError after shell quoting removed quotes around CLI. Its diagnostic at `repo2demo/failure/demo.mp4` was inspected at 6 seconds and faithfully shows the error. PlaybookVision's build-dependency installation reported ENOSPC inside the bounded sandbox (128 MiB temporary filesystem), with subsequent repeated repairs. These are failures, not working demos; external-drive capacity was not exhausted. Full attempt logs remain under each external evidence directory.
+The self-run selected `repo2demo doctor`, which checks the host's Docker and model installation. Those prerequisites are outside the isolated target container. PlaybookVision's three plans proposed placeholder media or model files, and validation rejected them before execution. Neither automatic run produced a video. The external drive holds the full attempt evidence. [Machine-readable results](results.json) · [Earlier runs](../eval/dogfood-history/6c1e7aee039b95ab/README.md)

@@ -1,10 +1,6 @@
-# External drive needed for remaining local recordings
+# No action required
 
-The validated source and modern README are published at https://github.com/mahin1-coder/repo2demo. All selected evaluation outcomes are complete and reviewed; implementation, model and runtime remain frozen.
-
-The external drive `/Volumes/Untitled` disconnected before the current local dogfood runs began. Reconnect it to finish the self/PlaybookVision dogfood runs and the refreshed 45–75-second LinkedIn video. Models and recordings stay on that drive. No model or large recording was moved onto internal storage.
-
-`LINKEDIN_POST.md` is updated locally with the verified results and correct GitHub link. LinkedIn has not been posted. The previous video alias is preserved as `demo/linkedin-baseline-v0.1.mp4`; it contains historical results and is not the refreshed deliverable.
+The external drive reconnected. The release model and Docker images matched the frozen evaluation, both requested local projects were tested, and the 54-second LinkedIn draft and its post are ready locally. The user will decide when to post. [Local test outcomes](demos/README.md)
 
 ## Existing publication authorization
 

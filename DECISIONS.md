@@ -178,3 +178,13 @@ The selected model stores its chat template in a separate .jinja file. Fresh-tes
 ## Requested GitHub publishing account
 
 The initial public repository used the previously active Mahin-11 login. The user clarified that publication belongs under the authenticated mahin1-coder account. Switch the active GitHub login, publish the same committed history under mahin1-coder/repo2demo and update current README/post links. This is publication metadata and documentation only; frozen implementation/model/runtime files are unchanged. Prior CI and historical records retain their original provenance. The external Untitled drive disconnected after evaluation and before current local dogfooding, so model/media work waits for that drive rather than using internal storage.
+
+<!-- repo2demo:final-validation:start -->
+## Release recordings and evaluation
+
+We froze the implementation, local model and Docker runtime before testing five fresh repositories. Four produced recordings that passed agent review. Eleven of the 20 development repositories passed their most recent reviewed attempt. Those 20 outcomes span multiple tuning revisions. Microdot was the one fresh failure. [Results and failure categories](EVAL.md)
+
+After the external drive reconnected, we checked the model and image identities against the freeze. A clean Humanize run stopped at the 300-second planning limit. We retained that attempt separately from the evaluation. A new uncached Boltons run on the same release completed in 367.851 seconds on its first attempt. The README uses its actual GIF. The local launch video includes its CLI recording at labeled 17× speed, the full 18-second demo at original speed and the fresh evaluation result. Its source MP4 SHA-256 is `24ed7d4c2744611d97506a2a3a117d3c7fc5ebe8f6139b7b2056f0b2b9a3b804`.
+
+Both automatic local runs failed. The self-run selected a host prerequisite check inside the target container. All three PlaybookVision plans proposed placeholder files. The optional laptop checkout was absent. These local outcomes are separate from the published benchmark. [Local runs and retained evidence](demos/README.md)
+<!-- repo2demo:final-validation:end -->

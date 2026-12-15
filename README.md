@@ -20,16 +20,14 @@
 <p align="center"><img src="assets/repo2demo-banner.svg" alt="A public repository passes through an isolated run to produce a recorded demo and evidence." width="1280"></p>
 
 <!-- repo2demo:validation:start -->
-> **Validation recorded:** 11/20 (55%) reviewed regression successes and 4/5 (80%) fresh held-out successes. Both cohorts are complete with no videos awaiting review. See [evaluation](#evaluation) for failures and scope.
+> **4 of 5 fresh repositories produced a reviewed working demo.** On the 20 repositories used during development, 11 succeeded. [See the results and failures](#evaluation).
 <!-- repo2demo:validation:end -->
 
-Provide a public GitHub URL. repo2demo inspects the source, plans a demonstration, runs it in Docker, checks the recorded behavior, and composes captioned video with inspectable evidence.
+### Watch a real run
 
-### A real recording
+![Boltons formatting two Python function calls in the recorded Docker terminal](assets/boltons-demo.gif)
 
-![A real Click styling call recorded inside the offline sandbox](assets/click-demo.gif)
-
-A prior real styling API recording from pinned Click source, installed and recorded offline. Current acceptance results are below.
+Boltons turned two sets of inputs into the strings `d()` and `f('a', 'b')`. repo2demo installed the pinned checkout, ran the example offline and recorded the output. On the 8 GB Apple Silicon test Mac, this uncached run took **6 minutes 8 seconds** and succeeded on the first attempt. The GIF shows ten seconds of the finished demo. [Boltons source revision](https://github.com/mahmoud/boltons/tree/d31d821d56c8f7756af9c30a864077f2e5855321)
 
 ## Quick start
 
@@ -57,10 +55,11 @@ Setup prepares packaged, trusted runtime images and the pinned ungated model out
 **3. Make a demo**
 
 ```sh
-repo2demo https://github.com/python-humanize/humanize
+REPO2DEMO_KEEP_MODEL_WARM=1 repo2demo https://github.com/mahmoud/boltons \
+  --sha d31d821d56c8f7756af9c30a864077f2e5855321 --out ./boltons-demo
 ```
 
-The CLI prints artifact/evidence paths or exits nonzero with a failure category and next step.
+Open `boltons-demo/demo.mp4` to watch the result. This command pins the revision shown above and keeps the model loaded between stages. To try another public GitHub repository, change the URL and omit `--sha`. If a run fails, the CLI prints its failure category and the path to the evidence.
 
 ## What you get
 
@@ -149,7 +148,7 @@ Optional providers require an existing `OPENAI_API_KEY` or `ANTHROPIC_API_KEY` i
 ```sh
 repo2demo setup --backend openai
 repo2demo doctor --backend openai
-repo2demo https://github.com/python-humanize/humanize --backend openai
+repo2demo https://github.com/mahmoud/boltons --backend openai
 ```
 
 `--backend anthropic` selects Anthropic. `OPENAI_BASE_URL` / `ANTHROPIC_BASE_URL` select endpoints; `REPO2DEMO_API_MODEL` selects the API model. Adapters are unit-tested, not exercised by the local evaluation. Keys stay outside containers.
